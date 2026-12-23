@@ -1,0 +1,51 @@
+name: my_money
+description: "Personal ad-free money manager with double-entry ledger, budgets, Realbyte import, notification inbox, and encrypted Google Drive backup."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.14.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  material_ui: ^1.1.0
+  cupertino_icons: ^1.0.8
+  flutter_riverpod: ^2.6.1
+  go_router: ^14.6.2
+  drift: ^2.22.1
+  drift_flutter: ^0.2.4
+  sqlite3_flutter_libs: ^0.5.28
+  path_provider: ^2.1.5
+  path: ^1.9.0
+  intl: ^0.20.2
+  fl_chart: ^0.69.2
+  table_calendar: ^3.1.2
+  image_picker: ^1.1.2
+  flutter_image_compress: ^2.3.0
+  excel: ^4.0.6
+  csv: ^6.0.0
+  file_picker: ^13.0.0
+  share_plus: ^13.3.1
+  home_widget: ^0.7.0
+  cryptography: ^2.7.0
+  crypto: ^3.0.6
+  google_sign_in: ^6.2.2
+  googleapis: ^13.2.0
+  http: ^1.2.2
+  workmanager: ^0.10.10
+  shared_preferences: ^2.3.5
+  uuid: ^4.5.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  drift_dev: ^2.22.1
+  build_runner: ^2.4.14
+
+flutter:
+  uses-material-design: true
+  generate: true

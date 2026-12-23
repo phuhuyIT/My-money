@@ -1,0 +1,8 @@
+{
+  "@@locale": "en",
+  "appTitle": "MyMoney",
+  "navTransactions": "Transactions",
+  "navStats": "Stats",
+  "navAccounts": "Accounts",
+  "navBudgets": "Budgets"
+}
