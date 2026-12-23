@@ -192,5 +192,68 @@
   "inboxPlaceholderBody": "Android Notification Auto-Capture & Review Inbox will be enabled in Milestone 4.",
   "statsPlaceholderBody": "Interactive spending donut chart & 6/12-month cash flow bars will be built in Milestone 2.",
   "budgetsPlaceholderBody": "Overall & category monthly budgets with subcategory rollups will be built in Milestone 2.",
-  "quickAddTooltip": "Add transaction"
+  "quickAddTooltip": "Add transaction",
+  "statsPeriodCycle": "Cycle",
+  "statsPeriodYear": "Year",
+  "statsPeriodCustom": "Custom",
+  "statsPickDateRange": "Choose date range",
+  "statsPreviousYear": "Previous year",
+  "statsNextYear": "Next year",
+  "statsCategoryBreakdown": "Category Breakdown",
+  "statsCashFlow": "Cash Flow",
+  "statsCashFlow6M": "6M",
+  "statsCashFlow12M": "12M",
+  "statsUncategorized": "Uncategorized",
+  "statsDirectCategory": "Direct",
+  "statsTxCount": "{count} transactions",
+  "@statsTxCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "statsEmptyExpense": "No spending recorded in this period.",
+  "statsEmptyIncome": "No income recorded in this period.",
+  "statsDrilldownHint": "Tap a category to inspect subcategories and transactions",
+  "statsSubcategories": "Subcategories",
+  "statsAllInCategory": "All in category",
+  "budgetsOverallTitle": "Overall Monthly Budget",
+  "budgetsCategorySection": "Category Budgets",
+  "budgetsAddBudget": "Add Budget",
+  "budgetsEditBudget": "Edit Budget",
+  "budgetsSetOverall": "Set Overall Budget",
+  "budgetsTargetLabel": "Budget Target",
+  "budgetsOverallOption": "Overall (All Expenses)",
+  "budgetsMonthlyLimit": "Monthly Limit (VND)",
+  "budgetsSpent": "Spent",
+  "budgetsRemaining": "Remaining",
+  "budgetsLeftAmount": "{amount} left",
+  "@budgetsLeftAmount": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "budgetsOverByAmount": "Over by {amount}",
+  "@budgetsOverByAmount": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "budgetsIncludesSubcategories": "Includes subcategories",
+  "budgetsStatusSafe": "On track",
+  "budgetsStatusWarning": "Near limit",
+  "budgetsStatusExceeded": "Over budget",
+  "budgetsNoOverall": "No overall monthly budget set yet.",
+  "budgetsEmptyTitle": "No category budgets yet",
+  "budgetsEmptySubtitle": "Add a monthly budget to track spending limits per main category.",
+  "budgetsDeleteConfirmTitle": "Delete budget?",
+  "budgetsDeleteConfirmBody": "This removes the budget limit. Your transactions are not affected.",
+  "budgetsValidationLimit": "Please enter a budget limit greater than 0.",
+  "budgetsSaved": "Budget saved",
+  "budgetsDeleted": "Budget deleted"
 }

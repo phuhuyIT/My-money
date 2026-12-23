@@ -50,7 +50,7 @@ final appRouterProvider = Provider<GoRouter>((ref) {
             routes: [
               GoRoute(
                 path: '/stats',
-                builder: (context, state) => const StatsPlaceholderScreen(),
+                builder: (context, state) => const StatsScreen(),
               ),
             ],
           ),
@@ -75,7 +75,7 @@ final appRouterProvider = Provider<GoRouter>((ref) {
             routes: [
               GoRoute(
                 path: '/budgets',
-                builder: (context, state) => const BudgetsPlaceholderScreen(),
+                builder: (context, state) => const BudgetsScreen(),
               ),
             ],
           ),

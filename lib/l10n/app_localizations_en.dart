@@ -468,4 +468,140 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get quickAddTooltip => 'Add transaction';
+
+  @override
+  String get statsPeriodCycle => 'Cycle';
+
+  @override
+  String get statsPeriodYear => 'Year';
+
+  @override
+  String get statsPeriodCustom => 'Custom';
+
+  @override
+  String get statsPickDateRange => 'Choose date range';
+
+  @override
+  String get statsPreviousYear => 'Previous year';
+
+  @override
+  String get statsNextYear => 'Next year';
+
+  @override
+  String get statsCategoryBreakdown => 'Category Breakdown';
+
+  @override
+  String get statsCashFlow => 'Cash Flow';
+
+  @override
+  String get statsCashFlow6M => '6M';
+
+  @override
+  String get statsCashFlow12M => '12M';
+
+  @override
+  String get statsUncategorized => 'Uncategorized';
+
+  @override
+  String get statsDirectCategory => 'Direct';
+
+  @override
+  String statsTxCount(int count) {
+    return '$count transactions';
+  }
+
+  @override
+  String get statsEmptyExpense => 'No spending recorded in this period.';
+
+  @override
+  String get statsEmptyIncome => 'No income recorded in this period.';
+
+  @override
+  String get statsDrilldownHint =>
+      'Tap a category to inspect subcategories and transactions';
+
+  @override
+  String get statsSubcategories => 'Subcategories';
+
+  @override
+  String get statsAllInCategory => 'All in category';
+
+  @override
+  String get budgetsOverallTitle => 'Overall Monthly Budget';
+
+  @override
+  String get budgetsCategorySection => 'Category Budgets';
+
+  @override
+  String get budgetsAddBudget => 'Add Budget';
+
+  @override
+  String get budgetsEditBudget => 'Edit Budget';
+
+  @override
+  String get budgetsSetOverall => 'Set Overall Budget';
+
+  @override
+  String get budgetsTargetLabel => 'Budget Target';
+
+  @override
+  String get budgetsOverallOption => 'Overall (All Expenses)';
+
+  @override
+  String get budgetsMonthlyLimit => 'Monthly Limit (VND)';
+
+  @override
+  String get budgetsSpent => 'Spent';
+
+  @override
+  String get budgetsRemaining => 'Remaining';
+
+  @override
+  String budgetsLeftAmount(String amount) {
+    return '$amount left';
+  }
+
+  @override
+  String budgetsOverByAmount(String amount) {
+    return 'Over by $amount';
+  }
+
+  @override
+  String get budgetsIncludesSubcategories => 'Includes subcategories';
+
+  @override
+  String get budgetsStatusSafe => 'On track';
+
+  @override
+  String get budgetsStatusWarning => 'Near limit';
+
+  @override
+  String get budgetsStatusExceeded => 'Over budget';
+
+  @override
+  String get budgetsNoOverall => 'No overall monthly budget set yet.';
+
+  @override
+  String get budgetsEmptyTitle => 'No category budgets yet';
+
+  @override
+  String get budgetsEmptySubtitle =>
+      'Add a monthly budget to track spending limits per main category.';
+
+  @override
+  String get budgetsDeleteConfirmTitle => 'Delete budget?';
+
+  @override
+  String get budgetsDeleteConfirmBody =>
+      'This removes the budget limit. Your transactions are not affected.';
+
+  @override
+  String get budgetsValidationLimit =>
+      'Please enter a budget limit greater than 0.';
+
+  @override
+  String get budgetsSaved => 'Budget saved';
+
+  @override
+  String get budgetsDeleted => 'Budget deleted';
 }

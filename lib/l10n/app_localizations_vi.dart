@@ -468,4 +468,139 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get quickAddTooltip => 'Thêm giao dịch';
+
+  @override
+  String get statsPeriodCycle => 'Chu kỳ';
+
+  @override
+  String get statsPeriodYear => 'Năm';
+
+  @override
+  String get statsPeriodCustom => 'Tùy chọn';
+
+  @override
+  String get statsPickDateRange => 'Chọn khoảng ngày';
+
+  @override
+  String get statsPreviousYear => 'Năm trước';
+
+  @override
+  String get statsNextYear => 'Năm sau';
+
+  @override
+  String get statsCategoryBreakdown => 'Cơ cấu danh mục';
+
+  @override
+  String get statsCashFlow => 'Dòng tiền';
+
+  @override
+  String get statsCashFlow6M => '6T';
+
+  @override
+  String get statsCashFlow12M => '12T';
+
+  @override
+  String get statsUncategorized => 'Chưa phân loại';
+
+  @override
+  String get statsDirectCategory => 'Trực tiếp';
+
+  @override
+  String statsTxCount(int count) {
+    return '$count giao dịch';
+  }
+
+  @override
+  String get statsEmptyExpense => 'Chưa có chi tiêu trong kỳ này.';
+
+  @override
+  String get statsEmptyIncome => 'Chưa có thu nhập trong kỳ này.';
+
+  @override
+  String get statsDrilldownHint =>
+      'Chạm danh mục để xem danh mục con và giao dịch';
+
+  @override
+  String get statsSubcategories => 'Danh mục con';
+
+  @override
+  String get statsAllInCategory => 'Tất cả trong danh mục';
+
+  @override
+  String get budgetsOverallTitle => 'Ngân sách tổng tháng';
+
+  @override
+  String get budgetsCategorySection => 'Ngân sách theo danh mục';
+
+  @override
+  String get budgetsAddBudget => 'Thêm ngân sách';
+
+  @override
+  String get budgetsEditBudget => 'Sửa ngân sách';
+
+  @override
+  String get budgetsSetOverall => 'Đặt ngân sách tổng';
+
+  @override
+  String get budgetsTargetLabel => 'Đối tượng ngân sách';
+
+  @override
+  String get budgetsOverallOption => 'Tổng chi tiêu (Tất cả)';
+
+  @override
+  String get budgetsMonthlyLimit => 'Hạn mức tháng (VND)';
+
+  @override
+  String get budgetsSpent => 'Đã chi';
+
+  @override
+  String get budgetsRemaining => 'Còn lại';
+
+  @override
+  String budgetsLeftAmount(String amount) {
+    return 'Còn $amount';
+  }
+
+  @override
+  String budgetsOverByAmount(String amount) {
+    return 'Vượt $amount';
+  }
+
+  @override
+  String get budgetsIncludesSubcategories => 'Bao gồm danh mục con';
+
+  @override
+  String get budgetsStatusSafe => 'Trong hạn mức';
+
+  @override
+  String get budgetsStatusWarning => 'Sắp chạm ngưỡng';
+
+  @override
+  String get budgetsStatusExceeded => 'Vượt ngân sách';
+
+  @override
+  String get budgetsNoOverall => 'Chưa đặt ngân sách tổng hàng tháng.';
+
+  @override
+  String get budgetsEmptyTitle => 'Chưa có ngân sách danh mục';
+
+  @override
+  String get budgetsEmptySubtitle =>
+      'Thêm ngân sách tháng để theo dõi hạn mức cho từng danh mục chính.';
+
+  @override
+  String get budgetsDeleteConfirmTitle => 'Xóa ngân sách?';
+
+  @override
+  String get budgetsDeleteConfirmBody =>
+      'Thao tác này chỉ xóa hạn mức ngân sách, không ảnh hưởng đến giao dịch.';
+
+  @override
+  String get budgetsValidationLimit => 'Vui lòng nhập hạn mức lớn hơn 0.';
+
+  @override
+  String get budgetsSaved => 'Đã lưu ngân sách';
+
+  @override
+  String get budgetsDeleted => 'Đã xóa ngân sách';
 }

@@ -958,6 +958,258 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Add transaction'**
   String get quickAddTooltip;
+
+  /// No description provided for @statsPeriodCycle.
+  ///
+  /// In en, this message translates to:
+  /// **'Cycle'**
+  String get statsPeriodCycle;
+
+  /// No description provided for @statsPeriodYear.
+  ///
+  /// In en, this message translates to:
+  /// **'Year'**
+  String get statsPeriodYear;
+
+  /// No description provided for @statsPeriodCustom.
+  ///
+  /// In en, this message translates to:
+  /// **'Custom'**
+  String get statsPeriodCustom;
+
+  /// No description provided for @statsPickDateRange.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose date range'**
+  String get statsPickDateRange;
+
+  /// No description provided for @statsPreviousYear.
+  ///
+  /// In en, this message translates to:
+  /// **'Previous year'**
+  String get statsPreviousYear;
+
+  /// No description provided for @statsNextYear.
+  ///
+  /// In en, this message translates to:
+  /// **'Next year'**
+  String get statsNextYear;
+
+  /// No description provided for @statsCategoryBreakdown.
+  ///
+  /// In en, this message translates to:
+  /// **'Category Breakdown'**
+  String get statsCategoryBreakdown;
+
+  /// No description provided for @statsCashFlow.
+  ///
+  /// In en, this message translates to:
+  /// **'Cash Flow'**
+  String get statsCashFlow;
+
+  /// No description provided for @statsCashFlow6M.
+  ///
+  /// In en, this message translates to:
+  /// **'6M'**
+  String get statsCashFlow6M;
+
+  /// No description provided for @statsCashFlow12M.
+  ///
+  /// In en, this message translates to:
+  /// **'12M'**
+  String get statsCashFlow12M;
+
+  /// No description provided for @statsUncategorized.
+  ///
+  /// In en, this message translates to:
+  /// **'Uncategorized'**
+  String get statsUncategorized;
+
+  /// No description provided for @statsDirectCategory.
+  ///
+  /// In en, this message translates to:
+  /// **'Direct'**
+  String get statsDirectCategory;
+
+  /// No description provided for @statsTxCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} transactions'**
+  String statsTxCount(int count);
+
+  /// No description provided for @statsEmptyExpense.
+  ///
+  /// In en, this message translates to:
+  /// **'No spending recorded in this period.'**
+  String get statsEmptyExpense;
+
+  /// No description provided for @statsEmptyIncome.
+  ///
+  /// In en, this message translates to:
+  /// **'No income recorded in this period.'**
+  String get statsEmptyIncome;
+
+  /// No description provided for @statsDrilldownHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Tap a category to inspect subcategories and transactions'**
+  String get statsDrilldownHint;
+
+  /// No description provided for @statsSubcategories.
+  ///
+  /// In en, this message translates to:
+  /// **'Subcategories'**
+  String get statsSubcategories;
+
+  /// No description provided for @statsAllInCategory.
+  ///
+  /// In en, this message translates to:
+  /// **'All in category'**
+  String get statsAllInCategory;
+
+  /// No description provided for @budgetsOverallTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Overall Monthly Budget'**
+  String get budgetsOverallTitle;
+
+  /// No description provided for @budgetsCategorySection.
+  ///
+  /// In en, this message translates to:
+  /// **'Category Budgets'**
+  String get budgetsCategorySection;
+
+  /// No description provided for @budgetsAddBudget.
+  ///
+  /// In en, this message translates to:
+  /// **'Add Budget'**
+  String get budgetsAddBudget;
+
+  /// No description provided for @budgetsEditBudget.
+  ///
+  /// In en, this message translates to:
+  /// **'Edit Budget'**
+  String get budgetsEditBudget;
+
+  /// No description provided for @budgetsSetOverall.
+  ///
+  /// In en, this message translates to:
+  /// **'Set Overall Budget'**
+  String get budgetsSetOverall;
+
+  /// No description provided for @budgetsTargetLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Budget Target'**
+  String get budgetsTargetLabel;
+
+  /// No description provided for @budgetsOverallOption.
+  ///
+  /// In en, this message translates to:
+  /// **'Overall (All Expenses)'**
+  String get budgetsOverallOption;
+
+  /// No description provided for @budgetsMonthlyLimit.
+  ///
+  /// In en, this message translates to:
+  /// **'Monthly Limit (VND)'**
+  String get budgetsMonthlyLimit;
+
+  /// No description provided for @budgetsSpent.
+  ///
+  /// In en, this message translates to:
+  /// **'Spent'**
+  String get budgetsSpent;
+
+  /// No description provided for @budgetsRemaining.
+  ///
+  /// In en, this message translates to:
+  /// **'Remaining'**
+  String get budgetsRemaining;
+
+  /// No description provided for @budgetsLeftAmount.
+  ///
+  /// In en, this message translates to:
+  /// **'{amount} left'**
+  String budgetsLeftAmount(String amount);
+
+  /// No description provided for @budgetsOverByAmount.
+  ///
+  /// In en, this message translates to:
+  /// **'Over by {amount}'**
+  String budgetsOverByAmount(String amount);
+
+  /// No description provided for @budgetsIncludesSubcategories.
+  ///
+  /// In en, this message translates to:
+  /// **'Includes subcategories'**
+  String get budgetsIncludesSubcategories;
+
+  /// No description provided for @budgetsStatusSafe.
+  ///
+  /// In en, this message translates to:
+  /// **'On track'**
+  String get budgetsStatusSafe;
+
+  /// No description provided for @budgetsStatusWarning.
+  ///
+  /// In en, this message translates to:
+  /// **'Near limit'**
+  String get budgetsStatusWarning;
+
+  /// No description provided for @budgetsStatusExceeded.
+  ///
+  /// In en, this message translates to:
+  /// **'Over budget'**
+  String get budgetsStatusExceeded;
+
+  /// No description provided for @budgetsNoOverall.
+  ///
+  /// In en, this message translates to:
+  /// **'No overall monthly budget set yet.'**
+  String get budgetsNoOverall;
+
+  /// No description provided for @budgetsEmptyTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'No category budgets yet'**
+  String get budgetsEmptyTitle;
+
+  /// No description provided for @budgetsEmptySubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Add a monthly budget to track spending limits per main category.'**
+  String get budgetsEmptySubtitle;
+
+  /// No description provided for @budgetsDeleteConfirmTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete budget?'**
+  String get budgetsDeleteConfirmTitle;
+
+  /// No description provided for @budgetsDeleteConfirmBody.
+  ///
+  /// In en, this message translates to:
+  /// **'This removes the budget limit. Your transactions are not affected.'**
+  String get budgetsDeleteConfirmBody;
+
+  /// No description provided for @budgetsValidationLimit.
+  ///
+  /// In en, this message translates to:
+  /// **'Please enter a budget limit greater than 0.'**
+  String get budgetsValidationLimit;
+
+  /// No description provided for @budgetsSaved.
+  ///
+  /// In en, this message translates to:
+  /// **'Budget saved'**
+  String get budgetsSaved;
+
+  /// No description provided for @budgetsDeleted.
+  ///
+  /// In en, this message translates to:
+  /// **'Budget deleted'**
+  String get budgetsDeleted;
 }
 
 class _AppLocalizationsDelegate

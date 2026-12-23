@@ -13,7 +13,7 @@ import 'helpers/test_sqlite.dart';
 void main() {
   ensureTestSqliteLoaded();
 
-  testWidgets('MyMoneyApp renders 4 navigation tabs and center add button', (
+  testWidgets('MyMoneyApp renders 4 navigation tabs and switches to Stats & Budgets', (
     WidgetTester tester,
   ) async {
     SharedPreferences.setMockInitialValues({});
@@ -46,6 +46,23 @@ void main() {
     expect(find.text('Budgets'), findsOneWidget);
     expect(find.byIcon(Icons.add_rounded), findsOneWidget);
     expect(find.text('No transactions in this cycle'), findsOneWidget);
+
+    await tester.tap(find.text('Stats'));
+    await tester.pump();
+    await tester.runAsync(
+      () => Future<void>.delayed(const Duration(milliseconds: 100)),
+    );
+    await tester.pumpAndSettle();
+    expect(find.text('Cash Flow'), findsOneWidget);
+
+    await tester.tap(find.text('Budgets'));
+    await tester.pump();
+    await tester.runAsync(
+      () => Future<void>.delayed(const Duration(milliseconds: 100)),
+    );
+    await tester.pumpAndSettle();
+    expect(find.text('Overall Monthly Budget'), findsOneWidget);
+    expect(find.text('No category budgets yet'), findsOneWidget);
 
     await tester.pumpWidget(const SizedBox.shrink());
     await tester.pumpAndSettle();

@@ -2,7 +2,9 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../data/db/app_database.dart';
 import '../data/repositories/accounts_repository.dart';
+import '../data/repositories/budgets_repository.dart';
 import '../data/repositories/categories_repository.dart';
+import '../data/repositories/stats_repository.dart';
 import '../data/repositories/transactions_repository.dart';
 import '../data/services/receipt_storage_service.dart';
 
@@ -22,6 +24,14 @@ final categoriesRepositoryProvider = Provider<CategoriesRepository>((ref) {
 
 final transactionsRepositoryProvider = Provider<TransactionsRepository>((ref) {
   return TransactionsRepository(ref.watch(appDatabaseProvider));
+});
+
+final statsRepositoryProvider = Provider<StatsRepository>((ref) {
+  return StatsRepository(ref.watch(appDatabaseProvider));
+});
+
+final budgetsRepositoryProvider = Provider<BudgetsRepository>((ref) {
+  return BudgetsRepository(ref.watch(appDatabaseProvider));
 });
 
 final receiptStorageServiceProvider = Provider<ReceiptStorageService>((ref) {

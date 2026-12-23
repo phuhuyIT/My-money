@@ -27,9 +27,9 @@ Check off `[x]` as each task and its verification pass.
 ---
 
 ## Milestone 2 — Stats & Category Budgets
-- [ ] Build Stats Tab (`lib/features/stats/presentation/stats_screen.dart`) with `fl_chart` category Donut chart (parent rollup + subcategory drill-down) and 6/12-month Cash Flow bar chart
-- [ ] Build Budgets Tab (`lib/features/budgets/presentation/budgets_screen.dart`) with Overall & Per-Category budgets, subcategory rollup, green/amber/red progress bars, and CRUD modal
-- [ ] Write & pass `test/data/stats_and_budgets_test.dart`
+- [x] Build Stats Tab (`lib/features/stats/presentation/stats_screen.dart`) with `fl_chart` category Donut chart (parent rollup + subcategory drill-down) and 6/12-month Cash Flow bar chart
+- [x] Build Budgets Tab (`lib/features/budgets/presentation/budgets_screen.dart`) with Overall & Per-Category budgets, subcategory rollup, green/amber/red progress bars, and CRUD modal
+- [x] Write & pass `test/data/stats_and_budgets_test.dart`
 
 ---
 

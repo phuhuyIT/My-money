@@ -192,5 +192,68 @@
   "inboxPlaceholderBody": "Tự động đọc thông báo Android & Hộp thư duyệt sẽ được bật ở Milestone 4.",
   "statsPlaceholderBody": "Biểu đồ tròn theo danh mục & biểu đồ dòng tiền 6/12 tháng sẽ được xây dựng ở Milestone 2.",
   "budgetsPlaceholderBody": "Ngân sách tổng & theo danh mục (gộp danh mục con) sẽ được xây dựng ở Milestone 2.",
-  "quickAddTooltip": "Thêm giao dịch"
+  "quickAddTooltip": "Thêm giao dịch",
+  "statsPeriodCycle": "Chu kỳ",
+  "statsPeriodYear": "Năm",
+  "statsPeriodCustom": "Tùy chọn",
+  "statsPickDateRange": "Chọn khoảng ngày",
+  "statsPreviousYear": "Năm trước",
+  "statsNextYear": "Năm sau",
+  "statsCategoryBreakdown": "Cơ cấu danh mục",
+  "statsCashFlow": "Dòng tiền",
+  "statsCashFlow6M": "6T",
+  "statsCashFlow12M": "12T",
+  "statsUncategorized": "Chưa phân loại",
+  "statsDirectCategory": "Trực tiếp",
+  "statsTxCount": "{count} giao dịch",
+  "@statsTxCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "statsEmptyExpense": "Chưa có chi tiêu trong kỳ này.",
+  "statsEmptyIncome": "Chưa có thu nhập trong kỳ này.",
+  "statsDrilldownHint": "Chạm danh mục để xem danh mục con và giao dịch",
+  "statsSubcategories": "Danh mục con",
+  "statsAllInCategory": "Tất cả trong danh mục",
+  "budgetsOverallTitle": "Ngân sách tổng tháng",
+  "budgetsCategorySection": "Ngân sách theo danh mục",
+  "budgetsAddBudget": "Thêm ngân sách",
+  "budgetsEditBudget": "Sửa ngân sách",
+  "budgetsSetOverall": "Đặt ngân sách tổng",
+  "budgetsTargetLabel": "Đối tượng ngân sách",
+  "budgetsOverallOption": "Tổng chi tiêu (Tất cả)",
+  "budgetsMonthlyLimit": "Hạn mức tháng (VND)",
+  "budgetsSpent": "Đã chi",
+  "budgetsRemaining": "Còn lại",
+  "budgetsLeftAmount": "Còn {amount}",
+  "@budgetsLeftAmount": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "budgetsOverByAmount": "Vượt {amount}",
+  "@budgetsOverByAmount": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "budgetsIncludesSubcategories": "Bao gồm danh mục con",
+  "budgetsStatusSafe": "Trong hạn mức",
+  "budgetsStatusWarning": "Sắp chạm ngưỡng",
+  "budgetsStatusExceeded": "Vượt ngân sách",
+  "budgetsNoOverall": "Chưa đặt ngân sách tổng hàng tháng.",
+  "budgetsEmptyTitle": "Chưa có ngân sách danh mục",
+  "budgetsEmptySubtitle": "Thêm ngân sách tháng để theo dõi hạn mức cho từng danh mục chính.",
+  "budgetsDeleteConfirmTitle": "Xóa ngân sách?",
+  "budgetsDeleteConfirmBody": "Thao tác này chỉ xóa hạn mức ngân sách, không ảnh hưởng đến giao dịch.",
+  "budgetsValidationLimit": "Vui lòng nhập hạn mức lớn hơn 0.",
+  "budgetsSaved": "Đã lưu ngân sách",
+  "budgetsDeleted": "Đã xóa ngân sách"
 }
