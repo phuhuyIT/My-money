@@ -415,7 +415,8 @@ class AppLocalizationsVi extends AppLocalizations {
   String get settingsCloudBackup => 'Sao lưu Google Drive mã hóa';
 
   @override
-  String get settingsCloudBackupSubtitle => 'Sẽ có ở Milestone 5';
+  String get settingsCloudBackupSubtitle =>
+      'Tự động sao lưu AES-256-GCM & khôi phục 1 chạm';
 
   @override
   String get categoriesTitle => 'Danh mục';
@@ -857,4 +858,101 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get widgetIncomeBtn => '+ Thu nhập';
+
+  @override
+  String get backupTitle => 'Sao lưu đám mây';
+
+  @override
+  String get backupAccountSection => 'Tài khoản Google Drive';
+
+  @override
+  String get backupSignedOut => 'Chưa đăng nhập Google Drive';
+
+  @override
+  String backupSignedInAs(String email) {
+    return 'Đang đăng nhập: $email';
+  }
+
+  @override
+  String get backupSignInButton => 'Đăng nhập Google';
+
+  @override
+  String get backupSignOutButton => 'Đăng xuất';
+
+  @override
+  String get backupOAuthHint =>
+      'Lưu riêng trong Google Drive appDataFolder. Cần cấu hình Android OAuth Client ID cho com.mymoney.app + SHA-1 (xem docs/google-drive-setup.md).';
+
+  @override
+  String get backupEncryptionSection => 'Mã hóa & Lịch tự động';
+
+  @override
+  String get backupPassphraseLabel => 'Mật khẩu mã hóa';
+
+  @override
+  String get backupPassphraseHint =>
+      'Dùng cho AES-256-GCM + PBKDF2 (100.000 vòng)';
+
+  @override
+  String get backupPassphraseWarning =>
+      'Mã hóa đầu-cuối: nếu quên mật khẩu này, bản sao lưu sẽ không thể giải mã.';
+
+  @override
+  String get backupPassphraseRequired => 'Vui lòng nhập mật khẩu mã hóa.';
+
+  @override
+  String get backupAutoToggleTitle => 'Tự động sao lưu hàng ngày';
+
+  @override
+  String get backupAutoToggleSubtitle =>
+      'Chạy nền trên Android khi có kết nối mạng';
+
+  @override
+  String get backupAutoNonAndroid =>
+      'Lịch sao lưu nền chỉ hỗ trợ Android. Sao lưu & khôi phục thủ công vẫn hoạt động tại đây.';
+
+  @override
+  String get backupActionsSection => 'Sao lưu & Khôi phục 1 chạm';
+
+  @override
+  String backupLastLocal(String time) {
+    return 'Lần sao lưu gần nhất: $time';
+  }
+
+  @override
+  String get backupNever => 'Chưa từng';
+
+  @override
+  String get backupRemoteNone => 'Chưa có bản sao lưu trên Google Drive.';
+
+  @override
+  String backupRemoteAvailable(String time) {
+    return 'Đã có bản sao lưu đám mây ($time)';
+  }
+
+  @override
+  String get backupRefreshStatus => 'Làm mới trạng thái';
+
+  @override
+  String get backupNowButton => 'Sao lưu ngay';
+
+  @override
+  String get backupRestoreButton => 'Khôi phục 1 chạm';
+
+  @override
+  String get backupRestoreConfirmTitle => 'Khôi phục từ Google Drive?';
+
+  @override
+  String get backupRestoreConfirmBody =>
+      'Dữ liệu hiện tại sẽ được thay thế bằng bản sao lưu mã hóa trên Drive. Bản sao an toàn .bak được giữ lại cho đến khi kiểm tra toàn vẹn thành công.';
+
+  @override
+  String backupSuccessMessage(int receipts) {
+    return 'Sao lưu thành công (đã tải lên $receipts hóa đơn mới).';
+  }
+
+  @override
+  String backupRestoreSuccessMessage(int transactions, int receipts) {
+    return 'Khôi phục thành công ($transactions giao dịch, $receipts hóa đơn).';
+  }
 }

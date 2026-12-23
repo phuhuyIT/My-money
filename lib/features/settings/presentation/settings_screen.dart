@@ -172,10 +172,11 @@ class SettingsScreen extends ConsumerWidget {
                 ),
                 const Divider(height: 1),
                 ListTile(
-                  enabled: false,
                   leading: const Icon(Icons.cloud_upload_outlined),
                   title: Text(l10n.settingsCloudBackup),
                   subtitle: Text(l10n.settingsCloudBackupSubtitle),
+                  trailing: const Icon(Icons.chevron_right_rounded),
+                  onTap: () => context.push('/backup'),
                 ),
               ],
             ),

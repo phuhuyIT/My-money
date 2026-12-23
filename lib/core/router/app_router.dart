@@ -4,6 +4,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../features/accounts/presentation/account_detail_screen.dart';
 import '../../features/accounts/presentation/accounts_screen.dart';
+import '../../features/backup/presentation/backup_screen.dart';
 import '../../features/budgets/presentation/budgets_screen.dart';
 import '../../features/import_export/presentation/import_export_screen.dart';
 import '../../features/inbox/presentation/inbox_screen.dart';
@@ -107,6 +108,11 @@ final appRouterProvider = Provider<GoRouter>((ref) {
         path: '/parser-rules',
         parentNavigatorKey: _rootNavigatorKey,
         builder: (context, state) => const ParserRulesScreen(),
+      ),
+      GoRoute(
+        path: '/backup',
+        parentNavigatorKey: _rootNavigatorKey,
+        builder: (context, state) => const BackupScreen(),
       ),
       GoRoute(
         path: '/quick-add',

@@ -51,10 +51,10 @@ Check off `[x]` as each task and its verification pass.
 ---
 
 ## Milestone 5 — Encrypted Google Drive Auto-Backup & 1-Tap Restore
-- [ ] Build `lib/features/backup/data/backup_crypto_service.dart` (`MYM1`, PBKDF2-HMAC-SHA256 100k, AES-256-GCM)
-- [ ] Build `lib/features/backup/data/google_drive_backup_service.dart` (`VACUUM INTO`, incremental receipts in `appDataFolder`, safe `.bak` rollback restore, `workmanager` background scheduling)
-- [ ] Build `lib/features/backup/presentation/backup_screen.dart`
-- [ ] Write & pass `test/features/backup_crypto_service_test.dart`
+- [x] Build `lib/features/backup/data/backup_crypto_service.dart` (`MYM1`, PBKDF2-HMAC-SHA256 100k, AES-256-GCM)
+- [x] Build `lib/features/backup/data/google_drive_backup_service.dart` (`VACUUM INTO`, incremental receipts in `appDataFolder`, safe `.bak` rollback restore, `workmanager` background scheduling)
+- [x] Build `lib/features/backup/presentation/backup_screen.dart`
+- [x] Write & pass `test/features/backup_crypto_service_test.dart`
 
 ---
 

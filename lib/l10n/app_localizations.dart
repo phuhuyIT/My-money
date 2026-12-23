@@ -866,7 +866,7 @@ abstract class AppLocalizations {
   /// No description provided for @settingsCloudBackupSubtitle.
   ///
   /// In en, this message translates to:
-  /// **'Coming in Milestone 5'**
+  /// **'AES-256-GCM auto-backup & 1-tap restore'**
   String get settingsCloudBackupSubtitle;
 
   /// No description provided for @categoriesTitle.
@@ -1653,6 +1653,168 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'+ Income'**
   String get widgetIncomeBtn;
+
+  /// No description provided for @backupTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Cloud Backup'**
+  String get backupTitle;
+
+  /// No description provided for @backupAccountSection.
+  ///
+  /// In en, this message translates to:
+  /// **'Google Drive Account'**
+  String get backupAccountSection;
+
+  /// No description provided for @backupSignedOut.
+  ///
+  /// In en, this message translates to:
+  /// **'Not signed in to Google Drive'**
+  String get backupSignedOut;
+
+  /// No description provided for @backupSignedInAs.
+  ///
+  /// In en, this message translates to:
+  /// **'Signed in as {email}'**
+  String backupSignedInAs(String email);
+
+  /// No description provided for @backupSignInButton.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign in with Google'**
+  String get backupSignInButton;
+
+  /// No description provided for @backupSignOutButton.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign out'**
+  String get backupSignOutButton;
+
+  /// No description provided for @backupOAuthHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Uses Google Drive appDataFolder. Requires an Android OAuth Client ID for com.mymoney.app + SHA-1 (see docs/google-drive-setup.md).'**
+  String get backupOAuthHint;
+
+  /// No description provided for @backupEncryptionSection.
+  ///
+  /// In en, this message translates to:
+  /// **'Encryption & Schedule'**
+  String get backupEncryptionSection;
+
+  /// No description provided for @backupPassphraseLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Backup Passphrase'**
+  String get backupPassphraseLabel;
+
+  /// No description provided for @backupPassphraseHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Used for AES-256-GCM + PBKDF2 (100k iterations)'**
+  String get backupPassphraseHint;
+
+  /// No description provided for @backupPassphraseWarning.
+  ///
+  /// In en, this message translates to:
+  /// **'Zero-knowledge encryption: if you forget this passphrase, backups cannot be decrypted.'**
+  String get backupPassphraseWarning;
+
+  /// No description provided for @backupPassphraseRequired.
+  ///
+  /// In en, this message translates to:
+  /// **'Please enter a backup passphrase.'**
+  String get backupPassphraseRequired;
+
+  /// No description provided for @backupAutoToggleTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Daily Auto-Backup'**
+  String get backupAutoToggleTitle;
+
+  /// No description provided for @backupAutoToggleSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Runs in the background on Android when connected'**
+  String get backupAutoToggleSubtitle;
+
+  /// No description provided for @backupAutoNonAndroid.
+  ///
+  /// In en, this message translates to:
+  /// **'Background auto-backup scheduling is Android-only. Manual backup & restore work directly here.'**
+  String get backupAutoNonAndroid;
+
+  /// No description provided for @backupActionsSection.
+  ///
+  /// In en, this message translates to:
+  /// **'Backup & 1-Tap Restore'**
+  String get backupActionsSection;
+
+  /// No description provided for @backupLastLocal.
+  ///
+  /// In en, this message translates to:
+  /// **'Last local backup: {time}'**
+  String backupLastLocal(String time);
+
+  /// No description provided for @backupNever.
+  ///
+  /// In en, this message translates to:
+  /// **'Never'**
+  String get backupNever;
+
+  /// No description provided for @backupRemoteNone.
+  ///
+  /// In en, this message translates to:
+  /// **'No backup found on Google Drive yet.'**
+  String get backupRemoteNone;
+
+  /// No description provided for @backupRemoteAvailable.
+  ///
+  /// In en, this message translates to:
+  /// **'Cloud backup available ({time})'**
+  String backupRemoteAvailable(String time);
+
+  /// No description provided for @backupRefreshStatus.
+  ///
+  /// In en, this message translates to:
+  /// **'Refresh status'**
+  String get backupRefreshStatus;
+
+  /// No description provided for @backupNowButton.
+  ///
+  /// In en, this message translates to:
+  /// **'Back Up Now'**
+  String get backupNowButton;
+
+  /// No description provided for @backupRestoreButton.
+  ///
+  /// In en, this message translates to:
+  /// **'1-Tap Restore'**
+  String get backupRestoreButton;
+
+  /// No description provided for @backupRestoreConfirmTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Restore from Google Drive?'**
+  String get backupRestoreConfirmTitle;
+
+  /// No description provided for @backupRestoreConfirmBody.
+  ///
+  /// In en, this message translates to:
+  /// **'This replaces your local ledger with the encrypted Drive backup. A .bak safety copy is kept until the restored database passes integrity verification.'**
+  String get backupRestoreConfirmBody;
+
+  /// No description provided for @backupSuccessMessage.
+  ///
+  /// In en, this message translates to:
+  /// **'Backup complete ({receipts} new receipts uploaded).'**
+  String backupSuccessMessage(int receipts);
+
+  /// No description provided for @backupRestoreSuccessMessage.
+  ///
+  /// In en, this message translates to:
+  /// **'Restore complete ({transactions} transactions, {receipts} receipts restored).'**
+  String backupRestoreSuccessMessage(int transactions, int receipts);
 }
 
 class _AppLocalizationsDelegate

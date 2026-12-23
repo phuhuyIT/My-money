@@ -163,7 +163,7 @@
   "settingsNotificationParser": "Tự động đọc thông báo ngân hàng",
   "settingsNotificationParserSubtitle": "Quy tắc regex & thử nghiệm trực tiếp (Android)",
   "settingsCloudBackup": "Sao lưu Google Drive mã hóa",
-  "settingsCloudBackupSubtitle": "Sẽ có ở Milestone 5",
+  "settingsCloudBackupSubtitle": "Tự động sao lưu AES-256-GCM & khôi phục 1 chạm",
   "categoriesTitle": "Danh mục",
   "categoriesAddMain": "Thêm danh mục chính",
   "categoriesAddSub": "Thêm danh mục con",
@@ -403,5 +403,70 @@
   "rulesDeleteConfirmBody": "Các bản nháp và giao dịch đã lưu không bị ảnh hưởng.",
   "rulesSaved": "Đã lưu quy tắc phân tích",
   "widgetExpenseBtn": "+ Chi tiêu",
-  "widgetIncomeBtn": "+ Thu nhập"
+  "widgetIncomeBtn": "+ Thu nhập",
+  "backupTitle": "Sao lưu đám mây",
+  "backupAccountSection": "Tài khoản Google Drive",
+  "backupSignedOut": "Chưa đăng nhập Google Drive",
+  "backupSignedInAs": "Đang đăng nhập: {email}",
+  "@backupSignedInAs": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "backupSignInButton": "Đăng nhập Google",
+  "backupSignOutButton": "Đăng xuất",
+  "backupOAuthHint": "Lưu riêng trong Google Drive appDataFolder. Cần cấu hình Android OAuth Client ID cho com.mymoney.app + SHA-1 (xem docs/google-drive-setup.md).",
+  "backupEncryptionSection": "Mã hóa & Lịch tự động",
+  "backupPassphraseLabel": "Mật khẩu mã hóa",
+  "backupPassphraseHint": "Dùng cho AES-256-GCM + PBKDF2 (100.000 vòng)",
+  "backupPassphraseWarning": "Mã hóa đầu-cuối: nếu quên mật khẩu này, bản sao lưu sẽ không thể giải mã.",
+  "backupPassphraseRequired": "Vui lòng nhập mật khẩu mã hóa.",
+  "backupAutoToggleTitle": "Tự động sao lưu hàng ngày",
+  "backupAutoToggleSubtitle": "Chạy nền trên Android khi có kết nối mạng",
+  "backupAutoNonAndroid": "Lịch sao lưu nền chỉ hỗ trợ Android. Sao lưu & khôi phục thủ công vẫn hoạt động tại đây.",
+  "backupActionsSection": "Sao lưu & Khôi phục 1 chạm",
+  "backupLastLocal": "Lần sao lưu gần nhất: {time}",
+  "@backupLastLocal": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "backupNever": "Chưa từng",
+  "backupRemoteNone": "Chưa có bản sao lưu trên Google Drive.",
+  "backupRemoteAvailable": "Đã có bản sao lưu đám mây ({time})",
+  "@backupRemoteAvailable": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "backupRefreshStatus": "Làm mới trạng thái",
+  "backupNowButton": "Sao lưu ngay",
+  "backupRestoreButton": "Khôi phục 1 chạm",
+  "backupRestoreConfirmTitle": "Khôi phục từ Google Drive?",
+  "backupRestoreConfirmBody": "Dữ liệu hiện tại sẽ được thay thế bằng bản sao lưu mã hóa trên Drive. Bản sao an toàn .bak được giữ lại cho đến khi kiểm tra toàn vẹn thành công.",
+  "backupSuccessMessage": "Sao lưu thành công (đã tải lên {receipts} hóa đơn mới).",
+  "@backupSuccessMessage": {
+    "placeholders": {
+      "receipts": {
+        "type": "int"
+      }
+    }
+  },
+  "backupRestoreSuccessMessage": "Khôi phục thành công ({transactions} giao dịch, {receipts} hóa đơn).",
+  "@backupRestoreSuccessMessage": {
+    "placeholders": {
+      "transactions": {
+        "type": "int"
+      },
+      "receipts": {
+        "type": "int"
+      }
+    }
+  }
 }

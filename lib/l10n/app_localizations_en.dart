@@ -415,7 +415,8 @@ class AppLocalizationsEn extends AppLocalizations {
   String get settingsCloudBackup => 'Encrypted Google Drive Backup';
 
   @override
-  String get settingsCloudBackupSubtitle => 'Coming in Milestone 5';
+  String get settingsCloudBackupSubtitle =>
+      'AES-256-GCM auto-backup & 1-tap restore';
 
   @override
   String get categoriesTitle => 'Categories';
@@ -857,4 +858,101 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get widgetIncomeBtn => '+ Income';
+
+  @override
+  String get backupTitle => 'Cloud Backup';
+
+  @override
+  String get backupAccountSection => 'Google Drive Account';
+
+  @override
+  String get backupSignedOut => 'Not signed in to Google Drive';
+
+  @override
+  String backupSignedInAs(String email) {
+    return 'Signed in as $email';
+  }
+
+  @override
+  String get backupSignInButton => 'Sign in with Google';
+
+  @override
+  String get backupSignOutButton => 'Sign out';
+
+  @override
+  String get backupOAuthHint =>
+      'Uses Google Drive appDataFolder. Requires an Android OAuth Client ID for com.mymoney.app + SHA-1 (see docs/google-drive-setup.md).';
+
+  @override
+  String get backupEncryptionSection => 'Encryption & Schedule';
+
+  @override
+  String get backupPassphraseLabel => 'Backup Passphrase';
+
+  @override
+  String get backupPassphraseHint =>
+      'Used for AES-256-GCM + PBKDF2 (100k iterations)';
+
+  @override
+  String get backupPassphraseWarning =>
+      'Zero-knowledge encryption: if you forget this passphrase, backups cannot be decrypted.';
+
+  @override
+  String get backupPassphraseRequired => 'Please enter a backup passphrase.';
+
+  @override
+  String get backupAutoToggleTitle => 'Daily Auto-Backup';
+
+  @override
+  String get backupAutoToggleSubtitle =>
+      'Runs in the background on Android when connected';
+
+  @override
+  String get backupAutoNonAndroid =>
+      'Background auto-backup scheduling is Android-only. Manual backup & restore work directly here.';
+
+  @override
+  String get backupActionsSection => 'Backup & 1-Tap Restore';
+
+  @override
+  String backupLastLocal(String time) {
+    return 'Last local backup: $time';
+  }
+
+  @override
+  String get backupNever => 'Never';
+
+  @override
+  String get backupRemoteNone => 'No backup found on Google Drive yet.';
+
+  @override
+  String backupRemoteAvailable(String time) {
+    return 'Cloud backup available ($time)';
+  }
+
+  @override
+  String get backupRefreshStatus => 'Refresh status';
+
+  @override
+  String get backupNowButton => 'Back Up Now';
+
+  @override
+  String get backupRestoreButton => '1-Tap Restore';
+
+  @override
+  String get backupRestoreConfirmTitle => 'Restore from Google Drive?';
+
+  @override
+  String get backupRestoreConfirmBody =>
+      'This replaces your local ledger with the encrypted Drive backup. A .bak safety copy is kept until the restored database passes integrity verification.';
+
+  @override
+  String backupSuccessMessage(int receipts) {
+    return 'Backup complete ($receipts new receipts uploaded).';
+  }
+
+  @override
+  String backupRestoreSuccessMessage(int transactions, int receipts) {
+    return 'Restore complete ($transactions transactions, $receipts receipts restored).';
+  }
 }

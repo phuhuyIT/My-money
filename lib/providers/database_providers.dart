@@ -7,11 +7,14 @@ import '../data/repositories/categories_repository.dart';
 import '../data/repositories/stats_repository.dart';
 import '../data/repositories/transactions_repository.dart';
 import '../data/services/receipt_storage_service.dart';
+import '../features/backup/data/backup_crypto_service.dart';
+import '../features/backup/data/google_drive_backup_service.dart';
 import '../features/import_export/data/ledger_export_service.dart';
 import '../features/import_export/data/realbyte_import_service.dart';
 import '../features/inbox/data/android_notification_bridge.dart';
 import '../features/inbox/data/home_widget_sync_service.dart';
 import '../features/inbox/data/inbox_repository.dart';
+import 'app_settings_provider.dart';
 
 final appDatabaseProvider = Provider<AppDatabase>((ref) {
   final db = AppDatabase();
@@ -62,4 +65,17 @@ final androidNotificationBridgeProvider =
 
 final homeWidgetSyncServiceProvider = Provider<HomeWidgetSyncService>((ref) {
   return HomeWidgetSyncService();
+});
+
+final backupCryptoServiceProvider = Provider<BackupCryptoService>((ref) {
+  return BackupCryptoService();
+});
+
+final googleDriveBackupServiceProvider =
+    Provider<GoogleDriveBackupService>((ref) {
+  return GoogleDriveBackupService(
+    db: ref.watch(appDatabaseProvider),
+    crypto: ref.watch(backupCryptoServiceProvider),
+    prefs: ref.watch(sharedPreferencesProvider),
+  );
 });

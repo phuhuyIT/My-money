@@ -163,7 +163,7 @@
   "settingsNotificationParser": "Notification Auto-Capture",
   "settingsNotificationParserSubtitle": "Bank notification regex rules & live tester (Android)",
   "settingsCloudBackup": "Encrypted Google Drive Backup",
-  "settingsCloudBackupSubtitle": "Coming in Milestone 5",
+  "settingsCloudBackupSubtitle": "AES-256-GCM auto-backup & 1-tap restore",
   "categoriesTitle": "Categories",
   "categoriesAddMain": "Add Main Category",
   "categoriesAddSub": "Add Subcategory",
@@ -403,5 +403,70 @@
   "rulesDeleteConfirmBody": "Existing drafts and transactions are not affected.",
   "rulesSaved": "Parser rule saved",
   "widgetExpenseBtn": "+ Expense",
-  "widgetIncomeBtn": "+ Income"
+  "widgetIncomeBtn": "+ Income",
+  "backupTitle": "Cloud Backup",
+  "backupAccountSection": "Google Drive Account",
+  "backupSignedOut": "Not signed in to Google Drive",
+  "backupSignedInAs": "Signed in as {email}",
+  "@backupSignedInAs": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "backupSignInButton": "Sign in with Google",
+  "backupSignOutButton": "Sign out",
+  "backupOAuthHint": "Uses Google Drive appDataFolder. Requires an Android OAuth Client ID for com.mymoney.app + SHA-1 (see docs/google-drive-setup.md).",
+  "backupEncryptionSection": "Encryption & Schedule",
+  "backupPassphraseLabel": "Backup Passphrase",
+  "backupPassphraseHint": "Used for AES-256-GCM + PBKDF2 (100k iterations)",
+  "backupPassphraseWarning": "Zero-knowledge encryption: if you forget this passphrase, backups cannot be decrypted.",
+  "backupPassphraseRequired": "Please enter a backup passphrase.",
+  "backupAutoToggleTitle": "Daily Auto-Backup",
+  "backupAutoToggleSubtitle": "Runs in the background on Android when connected",
+  "backupAutoNonAndroid": "Background auto-backup scheduling is Android-only. Manual backup & restore work directly here.",
+  "backupActionsSection": "Backup & 1-Tap Restore",
+  "backupLastLocal": "Last local backup: {time}",
+  "@backupLastLocal": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "backupNever": "Never",
+  "backupRemoteNone": "No backup found on Google Drive yet.",
+  "backupRemoteAvailable": "Cloud backup available ({time})",
+  "@backupRemoteAvailable": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "backupRefreshStatus": "Refresh status",
+  "backupNowButton": "Back Up Now",
+  "backupRestoreButton": "1-Tap Restore",
+  "backupRestoreConfirmTitle": "Restore from Google Drive?",
+  "backupRestoreConfirmBody": "This replaces your local ledger with the encrypted Drive backup. A .bak safety copy is kept until the restored database passes integrity verification.",
+  "backupSuccessMessage": "Backup complete ({receipts} new receipts uploaded).",
+  "@backupSuccessMessage": {
+    "placeholders": {
+      "receipts": {
+        "type": "int"
+      }
+    }
+  },
+  "backupRestoreSuccessMessage": "Restore complete ({transactions} transactions, {receipts} receipts restored).",
+  "@backupRestoreSuccessMessage": {
+    "placeholders": {
+      "transactions": {
+        "type": "int"
+      },
+      "receipts": {
+        "type": "int"
+      }
+    }
+  }
 }

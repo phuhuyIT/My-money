@@ -1,6 +1,6 @@
 # MyMoney — Progress & Handoff Board
 
-- **Active Milestone:** Milestone 4 complete — **Next Up: Milestone 5**
+- **Active Milestone:** Milestone 5 complete — **Next Up: Milestone 6 (Final Polish & Release APK)**
 - **Workspace Path:** `/home/mjphuhuy/src/My money`
 - **Package / App ID:** `my_money` / `com.mymoney.app`
 
@@ -9,7 +9,7 @@
 ## Current Inventory (What Exists Right Now)
 - **Toolchains installed:** JDK 17 (`/home/mjphuhuy/.local/opt/jdk-17`), Android SDK API 35 & 36 (`/home/mjphuhuy/.local/opt/android-sdk`), Flutter 3.50.4 / Dart 3.14.4 (`/home/mjphuhuy/.local/opt/flutter`).
 - **Environment helper:** `scripts/env.sh` (includes `NO_PROXY="127.0.0.1,localhost"` for local test WebSockets)
-- **Verified Baseline:** `flutter gen-l10n` (clean), `flutter analyze` (`No issues found!`), `flutter test` (`+30: All tests passed!`), `flutter build apk --debug` (`app-debug.apk` built cleanly)
+- **Verified Baseline:** `flutter gen-l10n` (clean), `flutter analyze` (`No issues found!`), `flutter test` (`+36: All tests passed!`), `flutter build apk --debug` (`app-debug.apk` built cleanly at Milestone 4)
 - **Docs & Agent Guides:** `AGENTS.md`, `README.md`, `docs/SPEC.md`, `docs/PLAN.md`, `docs/PROGRESS.md`, `docs/CHATGPT_PROMPT.md`, `docs/google-drive-setup.md`
 - **Config:** `pubspec.yaml` (`sqlite3` in `dev_dependencies` for Linux test override), `l10n.yaml`, `analysis_options.yaml`, `.gitignore` (ignores `.tool_cache/`)
 - **Android config & Kotlin:**
@@ -38,22 +38,23 @@
   - Budgets: `lib/features/budgets/presentation/budgets_screen.dart`, `budget_form_sheet.dart`
   - Import & Export: `lib/features/import_export/data/realbyte_import_service.dart`, `ledger_export_service.dart`, `lib/features/import_export/presentation/import_export_screen.dart`
   - Inbox & Parser Rules: `lib/features/inbox/data/notification_regex_engine.dart`, `inbox_repository.dart`, `android_notification_bridge.dart`, `home_widget_sync_service.dart`, `lib/features/inbox/presentation/inbox_screen.dart`, `parser_rules_screen.dart`
+  - Cloud Backup: `lib/features/backup/data/backup_crypto_service.dart`, `google_drive_backup_service.dart`, `lib/features/backup/presentation/backup_screen.dart`
   - Settings & Categories: `lib/features/settings/presentation/settings_screen.dart`, `categories_screen.dart`
 - **Tests:**
   - `test/helpers/test_sqlite.dart`
   - `test/core/calculator_engine_test.dart`, `test/core/cycle_date_utils_test.dart`
   - `test/data/double_entry_ledger_test.dart`, `test/data/stats_and_budgets_test.dart`
-  - `test/features/realbyte_import_export_test.dart`, `test/features/notification_regex_engine_test.dart`
+  - `test/features/realbyte_import_export_test.dart`, `test/features/notification_regex_engine_test.dart`, `test/features/backup_crypto_service_test.dart`
   - `test/widget_test.dart`
 
 ---
 
 ## Exact Next Action (For Antigravity or ChatGPT)
-Start **Milestone 5 — Encrypted Google Drive Auto-Backup & 1-Tap Restore** from `docs/PLAN.md`:
-1. Build `lib/features/backup/data/backup_crypto_service.dart` (`MYM1` header, `PBKDF2-HMAC-SHA256` 100k iterations, random 16B salt + 12B nonce + 16B MAC, `AES-256-GCM`).
-2. Build `lib/features/backup/data/google_drive_backup_service.dart` (`VACUUM INTO` clean SQLite snapshot, incremental `receipt_<hash>.enc` + `manifest.json.enc` in Drive `appDataFolder`, safe `.bak` rollback restore, `workmanager` background scheduling guarded by `Platform.isAndroid`).
-3. Build `lib/features/backup/presentation/backup_screen.dart`, add `/backup` route in `lib/core/router/app_router.dart`, enable the Cloud Backup tile in `lib/features/settings/presentation/settings_screen.dart`, and add EN/VI ARB strings.
-4. Write & pass `test/features/backup_crypto_service_test.dart`.
+Start **Milestone 6 — Localization Polish, Full Verification & Release APK** from `docs/PLAN.md`:
+1. Audit & complete all VI / EN strings in `lib/l10n/app_en.arb` and `lib/l10n/app_vi.arb` (verify zero hardcoded English UI labels remain).
+2. Expand `test/widget_test.dart` to test the main navigation shell and Fast Entry calculator flow (`+` FAB -> calculator keypad `000`/`+` -> save).
+3. Pass `flutter gen-l10n`, `flutter analyze` (0 issues), `flutter test`, `flutter build apk --debug`, and `flutter build apk --release`.
+4. Finalize `README.md` with exact build/install/SHA-1 instructions and commit `main`.
 
 ---
 
@@ -65,3 +66,4 @@ Start **Milestone 5 — Encrypted Google Drive Auto-Backup & 1-Tap Restore** fro
 | 2026-12-23 | Antigravity | Completed Milestone 2: added `StatsRepository`, `BudgetsRepository`, `stats_budget_models.dart`, and `stats_budget_providers.dart`; built `StatsScreen` (`fl_chart` category Donut chart with parent rollup + `CategoryDrilldownSheet` + 6M/12M Cash Flow bar chart, Cycle/Year/Custom modes) and `BudgetsScreen` (Overall + Per-Category budgets with subcategory rollup, green/amber/red thresholds, and `BudgetFormSheet`); added EN/VI ARB strings and `test/data/stats_and_budgets_test.dart`; verified `flutter analyze` (0 issues) and `flutter test` (+22 passed). | Begin Milestone 3 (Realbyte Import & Excel/CSV Export). |
 | 2026-12-23 | Antigravity | Completed Milestone 3: built `RealbyteImportService` (`.xlsx` & `.csv`, flexible headers, `Transfer-Out` account-pair mapping, `Transfer-In` skip, VN number parsing, SHA-256 `dedupHash`, dry-run `ImportPreview`, atomic `commitImport`), `LedgerExportService` (`.xlsx` & UTF-8 BOM `.csv` + `share_plus`), and `ImportExportScreen` wired at `/import-export` from Settings; added EN/VI ARB strings and `test/features/realbyte_import_export_test.dart`; verified `flutter analyze` (0 issues) and `flutter test` (+26 passed). | Begin Milestone 4 (Android Notification Parser Inbox & Home Screen Widget). |
 | 2026-12-23 | Antigravity | Completed Milestone 4: added Android `MoneyNotificationListenerService.kt`, `MainActivity.kt` channels, `MoneyHomeWidgetProvider.kt` + XML resources, `AndroidManifest.xml` declarations; built `NotificationRegexEngine`, `InboxRepository`, Android-guarded bridges (`AndroidNotificationBridge`, `HomeWidgetSyncService`), `InboxScreen`, `ParserRulesScreen` (with bank presets + live tester), and `AppShellScaffold` lifecycle sync; added EN/VI ARB strings and `test/features/notification_regex_engine_test.dart`; verified `flutter analyze` (0 issues), `flutter test` (+30 passed), and `flutter build apk --debug` (built cleanly). | Begin Milestone 5 (Encrypted Google Drive Auto-Backup & 1-Tap Restore). |
+| 2026-12-23 | Antigravity | Completed Milestone 5: built `BackupCryptoService` (`MYM1`, PBKDF2-HMAC-SHA256 100k, AES-256-GCM), `GoogleDriveBackupService` (`VACUUM INTO`, incremental receipts in `appDataFolder`, safe `.bak` rollback restore, Android-guarded `workmanager` scheduling), and `BackupScreen` wired at `/backup` from Settings; initialized `BackupScheduler` in `main.dart`; added EN/VI ARB strings and `test/features/backup_crypto_service_test.dart`; verified `flutter analyze` (0 issues) and `flutter test` (+36 passed). | Begin Milestone 6 (Localization Polish, Full Verification & Release APK). |
