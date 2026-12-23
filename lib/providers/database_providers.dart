@@ -9,6 +9,9 @@ import '../data/repositories/transactions_repository.dart';
 import '../data/services/receipt_storage_service.dart';
 import '../features/import_export/data/ledger_export_service.dart';
 import '../features/import_export/data/realbyte_import_service.dart';
+import '../features/inbox/data/android_notification_bridge.dart';
+import '../features/inbox/data/home_widget_sync_service.dart';
+import '../features/inbox/data/inbox_repository.dart';
 
 final appDatabaseProvider = Provider<AppDatabase>((ref) {
   final db = AppDatabase();
@@ -46,4 +49,17 @@ final realbyteImportServiceProvider = Provider<RealbyteImportService>((ref) {
 
 final ledgerExportServiceProvider = Provider<LedgerExportService>((ref) {
   return LedgerExportService(ref.watch(appDatabaseProvider));
+});
+
+final inboxRepositoryProvider = Provider<InboxRepository>((ref) {
+  return InboxRepository(ref.watch(appDatabaseProvider));
+});
+
+final androidNotificationBridgeProvider =
+    Provider<AndroidNotificationBridge>((ref) {
+  return AndroidNotificationBridge();
+});
+
+final homeWidgetSyncServiceProvider = Provider<HomeWidgetSyncService>((ref) {
+  return HomeWidgetSyncService();
 });

@@ -161,7 +161,7 @@
   "settingsImportExport": "Nhập Realbyte & Xuất Excel/CSV",
   "settingsImportExportSubtitle": "Nhập tệp .xlsx/.csv & xuất sổ cái",
   "settingsNotificationParser": "Tự động đọc thông báo ngân hàng",
-  "settingsNotificationParserSubtitle": "Sẽ có ở Milestone 4 (Android)",
+  "settingsNotificationParserSubtitle": "Quy tắc regex & thử nghiệm trực tiếp (Android)",
   "settingsCloudBackup": "Sao lưu Google Drive mã hóa",
   "settingsCloudBackupSubtitle": "Sẽ có ở Milestone 5",
   "categoriesTitle": "Danh mục",
@@ -326,5 +326,82 @@
         "type": "String"
       }
     }
-  }
+  },
+  "inboxRulesButton": "Quy tắc",
+  "inboxDismissAll": "Bỏ qua tất cả",
+  "inboxDismissAllConfirmTitle": "Bỏ qua tất cả bản nháp?",
+  "inboxDismissAllConfirmBody": "Các bản nháp chờ duyệt sẽ bị ẩn khỏi hộp thư mà không thay đổi sổ cái.",
+  "inboxPermissionGranted": "Đã bật quyền đọc thông báo.",
+  "inboxPermissionMissing": "Hãy cấp quyền đọc thông báo để MyMoney tự động bắt biến động số dư ngân hàng & ví.",
+  "inboxGrantAccess": "Cấp quyền",
+  "inboxSyncNow": "Đồng bộ ngay",
+  "inboxSyncedCount": "Đã lấy thêm {count} bản nháp thông báo mới.",
+  "@inboxSyncedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "inboxNonAndroidNotice": "Tính năng tự động đọc thông báo chỉ hoạt động trên Android. Bạn vẫn có thể quản lý và thử nghiệm quy tắc regex tại đây.",
+  "inboxEmptyTitle": "Không có bản nháp chờ duyệt",
+  "inboxEmptySubtitle": "Thông báo ngân hàng khớp quy tắc sẽ xuất hiện tại đây để bạn duyệt trước khi ghi sổ.",
+  "inboxApprove": "Duyệt ghi sổ",
+  "inboxDismiss": "Bỏ qua",
+  "inboxApproveSheetTitle": "Duyệt bản nháp",
+  "inboxApprovedSuccess": "Đã duyệt và thêm giao dịch vào sổ cái.",
+  "rulesTitle": "Quy tắc phân tích",
+  "rulesAddRule": "Thêm quy tắc",
+  "rulesEditRule": "Sửa quy tắc",
+  "rulesPresetsTitle": "Mẫu ngân hàng phổ biến",
+  "rulesLiveTesterTitle": "Thử nghiệm Regex trực tiếp",
+  "rulesSamplePackage": "Tên gói ứng dụng mẫu",
+  "rulesSampleText": "Nội dung thông báo mẫu",
+  "rulesTestNoMatch": "Không có quy tắc đang bật nào khớp với thông báo này.",
+  "rulesTestMatched": "Khớp: {ruleName}",
+  "@rulesTestMatched": {
+    "placeholders": {
+      "ruleName": {
+        "type": "String"
+      }
+    }
+  },
+  "rulesTestDedupHash": "Mã chống trùng 60s: {hash}",
+  "@rulesTestDedupHash": {
+    "placeholders": {
+      "hash": {
+        "type": "String"
+      }
+    }
+  },
+  "rulesEmptyTitle": "Chưa có quy tắc nào",
+  "rulesEmptySubtitle": "Chọn mẫu ngân hàng ở trên hoặc nhấn + để tạo quy tắc regex.",
+  "rulesFormName": "Tên quy tắc",
+  "rulesFormPackage": "Tên gói Android (hoặc *)",
+  "rulesFormRegex": "Biểu thức Regex",
+  "rulesFormAmountGroup": "Nhóm bắt số tiền",
+  "rulesFormNoteGroup": "Nhóm bắt ghi chú (tùy chọn)",
+  "rulesFormDirectionMode": "Chế độ xác định thu/chi",
+  "rulesDirKeyword": "Từ khóa",
+  "rulesDirSign": "Dấu (+/-)",
+  "rulesDirFixedExpense": "Luôn là Chi tiêu",
+  "rulesDirFixedIncome": "Luôn là Thu nhập",
+  "rulesFormIncomeKeywords": "Từ khóa thu nhập (phân cách dấu phẩy)",
+  "rulesFormExpenseKeywords": "Từ khóa chi tiêu (phân cách dấu phẩy)",
+  "rulesFormDefaultAccount": "Tài khoản mặc định (tùy chọn)",
+  "rulesFormDefaultCategory": "Danh mục mặc định (tùy chọn)",
+  "rulesFormValidationRequired": "Vui lòng nhập tên quy tắc, gói ứng dụng và regex hợp lệ.",
+  "rulesFormValidationRegex": "Regex không hợp lệ: {error}",
+  "@rulesFormValidationRegex": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "rulesDeleteConfirmTitle": "Xóa quy tắc?",
+  "rulesDeleteConfirmBody": "Các bản nháp và giao dịch đã lưu không bị ảnh hưởng.",
+  "rulesSaved": "Đã lưu quy tắc phân tích",
+  "widgetExpenseBtn": "+ Chi tiêu",
+  "widgetIncomeBtn": "+ Thu nhập"
 }

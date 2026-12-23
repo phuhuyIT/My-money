@@ -161,7 +161,7 @@
   "settingsImportExport": "Realbyte Import & Export",
   "settingsImportExportSubtitle": "Import .xlsx/.csv backups & export ledger",
   "settingsNotificationParser": "Notification Auto-Capture",
-  "settingsNotificationParserSubtitle": "Coming in Milestone 4 (Android)",
+  "settingsNotificationParserSubtitle": "Bank notification regex rules & live tester (Android)",
   "settingsCloudBackup": "Encrypted Google Drive Backup",
   "settingsCloudBackupSubtitle": "Coming in Milestone 5",
   "categoriesTitle": "Categories",
@@ -326,5 +326,82 @@
         "type": "String"
       }
     }
-  }
+  },
+  "inboxRulesButton": "Rules",
+  "inboxDismissAll": "Dismiss all",
+  "inboxDismissAllConfirmTitle": "Dismiss all pending drafts?",
+  "inboxDismissAllConfirmBody": "Pending notification drafts will be hidden from the inbox without modifying your ledger.",
+  "inboxPermissionGranted": "Notification listener access is enabled.",
+  "inboxPermissionMissing": "Enable notification access so MyMoney can capture bank & e-wallet alerts.",
+  "inboxGrantAccess": "Grant Access",
+  "inboxSyncNow": "Sync Now",
+  "inboxSyncedCount": "Captured {count} new notification drafts.",
+  "@inboxSyncedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "inboxNonAndroidNotice": "Automatic notification capture is Android-only. You can still manage and test regex parser rules here.",
+  "inboxEmptyTitle": "No pending drafts",
+  "inboxEmptySubtitle": "Matched bank notifications will appear here for review before posting to your ledger.",
+  "inboxApprove": "Approve",
+  "inboxDismiss": "Dismiss",
+  "inboxApproveSheetTitle": "Approve Draft",
+  "inboxApprovedSuccess": "Draft approved and added to ledger.",
+  "rulesTitle": "Parser Rules",
+  "rulesAddRule": "Add Rule",
+  "rulesEditRule": "Edit Rule",
+  "rulesPresetsTitle": "Starter Bank Presets",
+  "rulesLiveTesterTitle": "Live Regex Tester",
+  "rulesSamplePackage": "Sample Package Name",
+  "rulesSampleText": "Sample Notification Text",
+  "rulesTestNoMatch": "No enabled rule matched this notification.",
+  "rulesTestMatched": "Matched: {ruleName}",
+  "@rulesTestMatched": {
+    "placeholders": {
+      "ruleName": {
+        "type": "String"
+      }
+    }
+  },
+  "rulesTestDedupHash": "60s dedup hash: {hash}",
+  "@rulesTestDedupHash": {
+    "placeholders": {
+      "hash": {
+        "type": "String"
+      }
+    }
+  },
+  "rulesEmptyTitle": "No parser rules yet",
+  "rulesEmptySubtitle": "Tap a preset above or + to add a regex rule for your bank app.",
+  "rulesFormName": "Rule Name",
+  "rulesFormPackage": "Android Package Name (or *)",
+  "rulesFormRegex": "Regex Pattern",
+  "rulesFormAmountGroup": "Amount Capture Group",
+  "rulesFormNoteGroup": "Note Capture Group (optional)",
+  "rulesFormDirectionMode": "Direction Mode",
+  "rulesDirKeyword": "Keyword",
+  "rulesDirSign": "Sign (+/-)",
+  "rulesDirFixedExpense": "Always Expense",
+  "rulesDirFixedIncome": "Always Income",
+  "rulesFormIncomeKeywords": "Income Keywords (comma-separated)",
+  "rulesFormExpenseKeywords": "Expense Keywords (comma-separated)",
+  "rulesFormDefaultAccount": "Default Account (optional)",
+  "rulesFormDefaultCategory": "Default Category (optional)",
+  "rulesFormValidationRequired": "Rule name, package, and valid regex are required.",
+  "rulesFormValidationRegex": "Invalid regex pattern: {error}",
+  "@rulesFormValidationRegex": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "rulesDeleteConfirmTitle": "Delete parser rule?",
+  "rulesDeleteConfirmBody": "Existing drafts and transactions are not affected.",
+  "rulesSaved": "Parser rule saved",
+  "widgetExpenseBtn": "+ Expense",
+  "widgetIncomeBtn": "+ Income"
 }

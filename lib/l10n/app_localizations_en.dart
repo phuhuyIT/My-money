@@ -409,7 +409,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get settingsNotificationParserSubtitle =>
-      'Coming in Milestone 4 (Android)';
+      'Bank notification regex rules & live tester (Android)';
 
   @override
   String get settingsCloudBackup => 'Encrypted Google Drive Backup';
@@ -694,4 +694,167 @@ class AppLocalizationsEn extends AppLocalizations {
   String importErrorPrefix(int row, String message) {
     return 'Row $row: $message';
   }
+
+  @override
+  String get inboxRulesButton => 'Rules';
+
+  @override
+  String get inboxDismissAll => 'Dismiss all';
+
+  @override
+  String get inboxDismissAllConfirmTitle => 'Dismiss all pending drafts?';
+
+  @override
+  String get inboxDismissAllConfirmBody =>
+      'Pending notification drafts will be hidden from the inbox without modifying your ledger.';
+
+  @override
+  String get inboxPermissionGranted =>
+      'Notification listener access is enabled.';
+
+  @override
+  String get inboxPermissionMissing =>
+      'Enable notification access so MyMoney can capture bank & e-wallet alerts.';
+
+  @override
+  String get inboxGrantAccess => 'Grant Access';
+
+  @override
+  String get inboxSyncNow => 'Sync Now';
+
+  @override
+  String inboxSyncedCount(int count) {
+    return 'Captured $count new notification drafts.';
+  }
+
+  @override
+  String get inboxNonAndroidNotice =>
+      'Automatic notification capture is Android-only. You can still manage and test regex parser rules here.';
+
+  @override
+  String get inboxEmptyTitle => 'No pending drafts';
+
+  @override
+  String get inboxEmptySubtitle =>
+      'Matched bank notifications will appear here for review before posting to your ledger.';
+
+  @override
+  String get inboxApprove => 'Approve';
+
+  @override
+  String get inboxDismiss => 'Dismiss';
+
+  @override
+  String get inboxApproveSheetTitle => 'Approve Draft';
+
+  @override
+  String get inboxApprovedSuccess => 'Draft approved and added to ledger.';
+
+  @override
+  String get rulesTitle => 'Parser Rules';
+
+  @override
+  String get rulesAddRule => 'Add Rule';
+
+  @override
+  String get rulesEditRule => 'Edit Rule';
+
+  @override
+  String get rulesPresetsTitle => 'Starter Bank Presets';
+
+  @override
+  String get rulesLiveTesterTitle => 'Live Regex Tester';
+
+  @override
+  String get rulesSamplePackage => 'Sample Package Name';
+
+  @override
+  String get rulesSampleText => 'Sample Notification Text';
+
+  @override
+  String get rulesTestNoMatch => 'No enabled rule matched this notification.';
+
+  @override
+  String rulesTestMatched(String ruleName) {
+    return 'Matched: $ruleName';
+  }
+
+  @override
+  String rulesTestDedupHash(String hash) {
+    return '60s dedup hash: $hash';
+  }
+
+  @override
+  String get rulesEmptyTitle => 'No parser rules yet';
+
+  @override
+  String get rulesEmptySubtitle =>
+      'Tap a preset above or + to add a regex rule for your bank app.';
+
+  @override
+  String get rulesFormName => 'Rule Name';
+
+  @override
+  String get rulesFormPackage => 'Android Package Name (or *)';
+
+  @override
+  String get rulesFormRegex => 'Regex Pattern';
+
+  @override
+  String get rulesFormAmountGroup => 'Amount Capture Group';
+
+  @override
+  String get rulesFormNoteGroup => 'Note Capture Group (optional)';
+
+  @override
+  String get rulesFormDirectionMode => 'Direction Mode';
+
+  @override
+  String get rulesDirKeyword => 'Keyword';
+
+  @override
+  String get rulesDirSign => 'Sign (+/-)';
+
+  @override
+  String get rulesDirFixedExpense => 'Always Expense';
+
+  @override
+  String get rulesDirFixedIncome => 'Always Income';
+
+  @override
+  String get rulesFormIncomeKeywords => 'Income Keywords (comma-separated)';
+
+  @override
+  String get rulesFormExpenseKeywords => 'Expense Keywords (comma-separated)';
+
+  @override
+  String get rulesFormDefaultAccount => 'Default Account (optional)';
+
+  @override
+  String get rulesFormDefaultCategory => 'Default Category (optional)';
+
+  @override
+  String get rulesFormValidationRequired =>
+      'Rule name, package, and valid regex are required.';
+
+  @override
+  String rulesFormValidationRegex(String error) {
+    return 'Invalid regex pattern: $error';
+  }
+
+  @override
+  String get rulesDeleteConfirmTitle => 'Delete parser rule?';
+
+  @override
+  String get rulesDeleteConfirmBody =>
+      'Existing drafts and transactions are not affected.';
+
+  @override
+  String get rulesSaved => 'Parser rule saved';
+
+  @override
+  String get widgetExpenseBtn => '+ Expense';
+
+  @override
+  String get widgetIncomeBtn => '+ Income';
 }

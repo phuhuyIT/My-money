@@ -164,10 +164,11 @@ class SettingsScreen extends ConsumerWidget {
                 ),
                 const Divider(height: 1),
                 ListTile(
-                  enabled: false,
                   leading: const Icon(Icons.notifications_active_outlined),
                   title: Text(l10n.settingsNotificationParser),
                   subtitle: Text(l10n.settingsNotificationParserSubtitle),
+                  trailing: const Icon(Icons.chevron_right_rounded),
+                  onTap: () => context.push('/parser-rules'),
                 ),
                 const Divider(height: 1),
                 ListTile(

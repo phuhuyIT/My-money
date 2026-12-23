@@ -42,11 +42,11 @@ Check off `[x]` as each task and its verification pass.
 ---
 
 ## Milestone 4 — Android Notification Parser Inbox & Home Screen Widget
-- [ ] Implement Android Kotlin `MoneyNotificationListenerService.kt` + `MainActivity.kt` (`MethodChannel` + `EventChannel` + persisted queue) + `AndroidManifest.xml` service declaration
-- [ ] Implement Dart `lib/features/inbox/data/notification_regex_engine.dart` (VND number parsing, direction modes, 60s dedup) guarded by `Platform.isAndroid` for native bridge
-- [ ] Build Review Inbox (`lib/features/inbox/presentation/inbox_screen.dart`) and Rule Manager + Live Tester (`lib/features/inbox/presentation/parser_rules_screen.dart`)
-- [ ] Implement Android Home Screen Quick-Add Widget (`MoneyHomeWidgetProvider.kt`, XML layout/info, `home_widget` updates + `mymoney://quick-add` deep links)
-- [ ] Write & pass `test/features/notification_regex_engine_test.dart` and verify `flutter build apk --debug`
+- [x] Implement Android Kotlin `MoneyNotificationListenerService.kt` + `MainActivity.kt` (`MethodChannel` + `EventChannel` + persisted queue) + `AndroidManifest.xml` service declaration
+- [x] Implement Dart `lib/features/inbox/data/notification_regex_engine.dart` (VND number parsing, direction modes, 60s dedup) guarded by `Platform.isAndroid` for native bridge
+- [x] Build Review Inbox (`lib/features/inbox/presentation/inbox_screen.dart`) and Rule Manager + Live Tester (`lib/features/inbox/presentation/parser_rules_screen.dart`)
+- [x] Implement Android Home Screen Quick-Add Widget (`MoneyHomeWidgetProvider.kt`, XML layout/info, `home_widget` updates + `mymoney://quick-add` deep links)
+- [x] Write & pass `test/features/notification_regex_engine_test.dart` and verify `flutter build apk --debug`
 
 ---
 

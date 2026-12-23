@@ -854,7 +854,7 @@ abstract class AppLocalizations {
   /// No description provided for @settingsNotificationParserSubtitle.
   ///
   /// In en, this message translates to:
-  /// **'Coming in Milestone 4 (Android)'**
+  /// **'Bank notification regex rules & live tester (Android)'**
   String get settingsNotificationParserSubtitle;
 
   /// No description provided for @settingsCloudBackup.
@@ -1359,6 +1359,300 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Row {row}: {message}'**
   String importErrorPrefix(int row, String message);
+
+  /// No description provided for @inboxRulesButton.
+  ///
+  /// In en, this message translates to:
+  /// **'Rules'**
+  String get inboxRulesButton;
+
+  /// No description provided for @inboxDismissAll.
+  ///
+  /// In en, this message translates to:
+  /// **'Dismiss all'**
+  String get inboxDismissAll;
+
+  /// No description provided for @inboxDismissAllConfirmTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Dismiss all pending drafts?'**
+  String get inboxDismissAllConfirmTitle;
+
+  /// No description provided for @inboxDismissAllConfirmBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Pending notification drafts will be hidden from the inbox without modifying your ledger.'**
+  String get inboxDismissAllConfirmBody;
+
+  /// No description provided for @inboxPermissionGranted.
+  ///
+  /// In en, this message translates to:
+  /// **'Notification listener access is enabled.'**
+  String get inboxPermissionGranted;
+
+  /// No description provided for @inboxPermissionMissing.
+  ///
+  /// In en, this message translates to:
+  /// **'Enable notification access so MyMoney can capture bank & e-wallet alerts.'**
+  String get inboxPermissionMissing;
+
+  /// No description provided for @inboxGrantAccess.
+  ///
+  /// In en, this message translates to:
+  /// **'Grant Access'**
+  String get inboxGrantAccess;
+
+  /// No description provided for @inboxSyncNow.
+  ///
+  /// In en, this message translates to:
+  /// **'Sync Now'**
+  String get inboxSyncNow;
+
+  /// No description provided for @inboxSyncedCount.
+  ///
+  /// In en, this message translates to:
+  /// **'Captured {count} new notification drafts.'**
+  String inboxSyncedCount(int count);
+
+  /// No description provided for @inboxNonAndroidNotice.
+  ///
+  /// In en, this message translates to:
+  /// **'Automatic notification capture is Android-only. You can still manage and test regex parser rules here.'**
+  String get inboxNonAndroidNotice;
+
+  /// No description provided for @inboxEmptyTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'No pending drafts'**
+  String get inboxEmptyTitle;
+
+  /// No description provided for @inboxEmptySubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Matched bank notifications will appear here for review before posting to your ledger.'**
+  String get inboxEmptySubtitle;
+
+  /// No description provided for @inboxApprove.
+  ///
+  /// In en, this message translates to:
+  /// **'Approve'**
+  String get inboxApprove;
+
+  /// No description provided for @inboxDismiss.
+  ///
+  /// In en, this message translates to:
+  /// **'Dismiss'**
+  String get inboxDismiss;
+
+  /// No description provided for @inboxApproveSheetTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Approve Draft'**
+  String get inboxApproveSheetTitle;
+
+  /// No description provided for @inboxApprovedSuccess.
+  ///
+  /// In en, this message translates to:
+  /// **'Draft approved and added to ledger.'**
+  String get inboxApprovedSuccess;
+
+  /// No description provided for @rulesTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Parser Rules'**
+  String get rulesTitle;
+
+  /// No description provided for @rulesAddRule.
+  ///
+  /// In en, this message translates to:
+  /// **'Add Rule'**
+  String get rulesAddRule;
+
+  /// No description provided for @rulesEditRule.
+  ///
+  /// In en, this message translates to:
+  /// **'Edit Rule'**
+  String get rulesEditRule;
+
+  /// No description provided for @rulesPresetsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Starter Bank Presets'**
+  String get rulesPresetsTitle;
+
+  /// No description provided for @rulesLiveTesterTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Live Regex Tester'**
+  String get rulesLiveTesterTitle;
+
+  /// No description provided for @rulesSamplePackage.
+  ///
+  /// In en, this message translates to:
+  /// **'Sample Package Name'**
+  String get rulesSamplePackage;
+
+  /// No description provided for @rulesSampleText.
+  ///
+  /// In en, this message translates to:
+  /// **'Sample Notification Text'**
+  String get rulesSampleText;
+
+  /// No description provided for @rulesTestNoMatch.
+  ///
+  /// In en, this message translates to:
+  /// **'No enabled rule matched this notification.'**
+  String get rulesTestNoMatch;
+
+  /// No description provided for @rulesTestMatched.
+  ///
+  /// In en, this message translates to:
+  /// **'Matched: {ruleName}'**
+  String rulesTestMatched(String ruleName);
+
+  /// No description provided for @rulesTestDedupHash.
+  ///
+  /// In en, this message translates to:
+  /// **'60s dedup hash: {hash}'**
+  String rulesTestDedupHash(String hash);
+
+  /// No description provided for @rulesEmptyTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'No parser rules yet'**
+  String get rulesEmptyTitle;
+
+  /// No description provided for @rulesEmptySubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Tap a preset above or + to add a regex rule for your bank app.'**
+  String get rulesEmptySubtitle;
+
+  /// No description provided for @rulesFormName.
+  ///
+  /// In en, this message translates to:
+  /// **'Rule Name'**
+  String get rulesFormName;
+
+  /// No description provided for @rulesFormPackage.
+  ///
+  /// In en, this message translates to:
+  /// **'Android Package Name (or *)'**
+  String get rulesFormPackage;
+
+  /// No description provided for @rulesFormRegex.
+  ///
+  /// In en, this message translates to:
+  /// **'Regex Pattern'**
+  String get rulesFormRegex;
+
+  /// No description provided for @rulesFormAmountGroup.
+  ///
+  /// In en, this message translates to:
+  /// **'Amount Capture Group'**
+  String get rulesFormAmountGroup;
+
+  /// No description provided for @rulesFormNoteGroup.
+  ///
+  /// In en, this message translates to:
+  /// **'Note Capture Group (optional)'**
+  String get rulesFormNoteGroup;
+
+  /// No description provided for @rulesFormDirectionMode.
+  ///
+  /// In en, this message translates to:
+  /// **'Direction Mode'**
+  String get rulesFormDirectionMode;
+
+  /// No description provided for @rulesDirKeyword.
+  ///
+  /// In en, this message translates to:
+  /// **'Keyword'**
+  String get rulesDirKeyword;
+
+  /// No description provided for @rulesDirSign.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign (+/-)'**
+  String get rulesDirSign;
+
+  /// No description provided for @rulesDirFixedExpense.
+  ///
+  /// In en, this message translates to:
+  /// **'Always Expense'**
+  String get rulesDirFixedExpense;
+
+  /// No description provided for @rulesDirFixedIncome.
+  ///
+  /// In en, this message translates to:
+  /// **'Always Income'**
+  String get rulesDirFixedIncome;
+
+  /// No description provided for @rulesFormIncomeKeywords.
+  ///
+  /// In en, this message translates to:
+  /// **'Income Keywords (comma-separated)'**
+  String get rulesFormIncomeKeywords;
+
+  /// No description provided for @rulesFormExpenseKeywords.
+  ///
+  /// In en, this message translates to:
+  /// **'Expense Keywords (comma-separated)'**
+  String get rulesFormExpenseKeywords;
+
+  /// No description provided for @rulesFormDefaultAccount.
+  ///
+  /// In en, this message translates to:
+  /// **'Default Account (optional)'**
+  String get rulesFormDefaultAccount;
+
+  /// No description provided for @rulesFormDefaultCategory.
+  ///
+  /// In en, this message translates to:
+  /// **'Default Category (optional)'**
+  String get rulesFormDefaultCategory;
+
+  /// No description provided for @rulesFormValidationRequired.
+  ///
+  /// In en, this message translates to:
+  /// **'Rule name, package, and valid regex are required.'**
+  String get rulesFormValidationRequired;
+
+  /// No description provided for @rulesFormValidationRegex.
+  ///
+  /// In en, this message translates to:
+  /// **'Invalid regex pattern: {error}'**
+  String rulesFormValidationRegex(String error);
+
+  /// No description provided for @rulesDeleteConfirmTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete parser rule?'**
+  String get rulesDeleteConfirmTitle;
+
+  /// No description provided for @rulesDeleteConfirmBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Existing drafts and transactions are not affected.'**
+  String get rulesDeleteConfirmBody;
+
+  /// No description provided for @rulesSaved.
+  ///
+  /// In en, this message translates to:
+  /// **'Parser rule saved'**
+  String get rulesSaved;
+
+  /// No description provided for @widgetExpenseBtn.
+  ///
+  /// In en, this message translates to:
+  /// **'+ Expense'**
+  String get widgetExpenseBtn;
+
+  /// No description provided for @widgetIncomeBtn.
+  ///
+  /// In en, this message translates to:
+  /// **'+ Income'**
+  String get widgetIncomeBtn;
 }
 
 class _AppLocalizationsDelegate

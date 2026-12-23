@@ -409,7 +409,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get settingsNotificationParserSubtitle =>
-      'Sẽ có ở Milestone 4 (Android)';
+      'Quy tắc regex & thử nghiệm trực tiếp (Android)';
 
   @override
   String get settingsCloudBackup => 'Sao lưu Google Drive mã hóa';
@@ -693,4 +693,168 @@ class AppLocalizationsVi extends AppLocalizations {
   String importErrorPrefix(int row, String message) {
     return 'Dòng $row: $message';
   }
+
+  @override
+  String get inboxRulesButton => 'Quy tắc';
+
+  @override
+  String get inboxDismissAll => 'Bỏ qua tất cả';
+
+  @override
+  String get inboxDismissAllConfirmTitle => 'Bỏ qua tất cả bản nháp?';
+
+  @override
+  String get inboxDismissAllConfirmBody =>
+      'Các bản nháp chờ duyệt sẽ bị ẩn khỏi hộp thư mà không thay đổi sổ cái.';
+
+  @override
+  String get inboxPermissionGranted => 'Đã bật quyền đọc thông báo.';
+
+  @override
+  String get inboxPermissionMissing =>
+      'Hãy cấp quyền đọc thông báo để MyMoney tự động bắt biến động số dư ngân hàng & ví.';
+
+  @override
+  String get inboxGrantAccess => 'Cấp quyền';
+
+  @override
+  String get inboxSyncNow => 'Đồng bộ ngay';
+
+  @override
+  String inboxSyncedCount(int count) {
+    return 'Đã lấy thêm $count bản nháp thông báo mới.';
+  }
+
+  @override
+  String get inboxNonAndroidNotice =>
+      'Tính năng tự động đọc thông báo chỉ hoạt động trên Android. Bạn vẫn có thể quản lý và thử nghiệm quy tắc regex tại đây.';
+
+  @override
+  String get inboxEmptyTitle => 'Không có bản nháp chờ duyệt';
+
+  @override
+  String get inboxEmptySubtitle =>
+      'Thông báo ngân hàng khớp quy tắc sẽ xuất hiện tại đây để bạn duyệt trước khi ghi sổ.';
+
+  @override
+  String get inboxApprove => 'Duyệt ghi sổ';
+
+  @override
+  String get inboxDismiss => 'Bỏ qua';
+
+  @override
+  String get inboxApproveSheetTitle => 'Duyệt bản nháp';
+
+  @override
+  String get inboxApprovedSuccess => 'Đã duyệt và thêm giao dịch vào sổ cái.';
+
+  @override
+  String get rulesTitle => 'Quy tắc phân tích';
+
+  @override
+  String get rulesAddRule => 'Thêm quy tắc';
+
+  @override
+  String get rulesEditRule => 'Sửa quy tắc';
+
+  @override
+  String get rulesPresetsTitle => 'Mẫu ngân hàng phổ biến';
+
+  @override
+  String get rulesLiveTesterTitle => 'Thử nghiệm Regex trực tiếp';
+
+  @override
+  String get rulesSamplePackage => 'Tên gói ứng dụng mẫu';
+
+  @override
+  String get rulesSampleText => 'Nội dung thông báo mẫu';
+
+  @override
+  String get rulesTestNoMatch =>
+      'Không có quy tắc đang bật nào khớp với thông báo này.';
+
+  @override
+  String rulesTestMatched(String ruleName) {
+    return 'Khớp: $ruleName';
+  }
+
+  @override
+  String rulesTestDedupHash(String hash) {
+    return 'Mã chống trùng 60s: $hash';
+  }
+
+  @override
+  String get rulesEmptyTitle => 'Chưa có quy tắc nào';
+
+  @override
+  String get rulesEmptySubtitle =>
+      'Chọn mẫu ngân hàng ở trên hoặc nhấn + để tạo quy tắc regex.';
+
+  @override
+  String get rulesFormName => 'Tên quy tắc';
+
+  @override
+  String get rulesFormPackage => 'Tên gói Android (hoặc *)';
+
+  @override
+  String get rulesFormRegex => 'Biểu thức Regex';
+
+  @override
+  String get rulesFormAmountGroup => 'Nhóm bắt số tiền';
+
+  @override
+  String get rulesFormNoteGroup => 'Nhóm bắt ghi chú (tùy chọn)';
+
+  @override
+  String get rulesFormDirectionMode => 'Chế độ xác định thu/chi';
+
+  @override
+  String get rulesDirKeyword => 'Từ khóa';
+
+  @override
+  String get rulesDirSign => 'Dấu (+/-)';
+
+  @override
+  String get rulesDirFixedExpense => 'Luôn là Chi tiêu';
+
+  @override
+  String get rulesDirFixedIncome => 'Luôn là Thu nhập';
+
+  @override
+  String get rulesFormIncomeKeywords => 'Từ khóa thu nhập (phân cách dấu phẩy)';
+
+  @override
+  String get rulesFormExpenseKeywords =>
+      'Từ khóa chi tiêu (phân cách dấu phẩy)';
+
+  @override
+  String get rulesFormDefaultAccount => 'Tài khoản mặc định (tùy chọn)';
+
+  @override
+  String get rulesFormDefaultCategory => 'Danh mục mặc định (tùy chọn)';
+
+  @override
+  String get rulesFormValidationRequired =>
+      'Vui lòng nhập tên quy tắc, gói ứng dụng và regex hợp lệ.';
+
+  @override
+  String rulesFormValidationRegex(String error) {
+    return 'Regex không hợp lệ: $error';
+  }
+
+  @override
+  String get rulesDeleteConfirmTitle => 'Xóa quy tắc?';
+
+  @override
+  String get rulesDeleteConfirmBody =>
+      'Các bản nháp và giao dịch đã lưu không bị ảnh hưởng.';
+
+  @override
+  String get rulesSaved => 'Đã lưu quy tắc phân tích';
+
+  @override
+  String get widgetExpenseBtn => '+ Chi tiêu';
+
+  @override
+  String get widgetIncomeBtn => '+ Thu nhập';
 }

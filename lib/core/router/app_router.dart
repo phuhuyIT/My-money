@@ -7,6 +7,7 @@ import '../../features/accounts/presentation/accounts_screen.dart';
 import '../../features/budgets/presentation/budgets_screen.dart';
 import '../../features/import_export/presentation/import_export_screen.dart';
 import '../../features/inbox/presentation/inbox_screen.dart';
+import '../../features/inbox/presentation/parser_rules_screen.dart';
 import '../../features/settings/presentation/categories_screen.dart';
 import '../../features/settings/presentation/settings_screen.dart';
 import '../../features/stats/presentation/stats_screen.dart';
@@ -100,7 +101,12 @@ final appRouterProvider = Provider<GoRouter>((ref) {
       GoRoute(
         path: '/inbox',
         parentNavigatorKey: _rootNavigatorKey,
-        builder: (context, state) => const InboxPlaceholderScreen(),
+        builder: (context, state) => const InboxScreen(),
+      ),
+      GoRoute(
+        path: '/parser-rules',
+        parentNavigatorKey: _rootNavigatorKey,
+        builder: (context, state) => const ParserRulesScreen(),
       ),
       GoRoute(
         path: '/quick-add',
