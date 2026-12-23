@@ -156,10 +156,11 @@ class SettingsScreen extends ConsumerWidget {
             child: Column(
               children: [
                 ListTile(
-                  enabled: false,
                   leading: const Icon(Icons.file_upload_outlined),
                   title: Text(l10n.settingsImportExport),
                   subtitle: Text(l10n.settingsImportExportSubtitle),
+                  trailing: const Icon(Icons.chevron_right_rounded),
+                  onTap: () => context.push('/import-export'),
                 ),
                 const Divider(height: 1),
                 ListTile(

@@ -7,6 +7,8 @@ import '../data/repositories/categories_repository.dart';
 import '../data/repositories/stats_repository.dart';
 import '../data/repositories/transactions_repository.dart';
 import '../data/services/receipt_storage_service.dart';
+import '../features/import_export/data/ledger_export_service.dart';
+import '../features/import_export/data/realbyte_import_service.dart';
 
 final appDatabaseProvider = Provider<AppDatabase>((ref) {
   final db = AppDatabase();
@@ -36,4 +38,12 @@ final budgetsRepositoryProvider = Provider<BudgetsRepository>((ref) {
 
 final receiptStorageServiceProvider = Provider<ReceiptStorageService>((ref) {
   return ReceiptStorageService();
+});
+
+final realbyteImportServiceProvider = Provider<RealbyteImportService>((ref) {
+  return RealbyteImportService(ref.watch(appDatabaseProvider));
+});
+
+final ledgerExportServiceProvider = Provider<LedgerExportService>((ref) {
+  return LedgerExportService(ref.watch(appDatabaseProvider));
 });

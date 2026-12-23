@@ -401,7 +401,8 @@ class AppLocalizationsVi extends AppLocalizations {
   String get settingsImportExport => 'Nhập Realbyte & Xuất Excel/CSV';
 
   @override
-  String get settingsImportExportSubtitle => 'Sẽ có ở Milestone 3';
+  String get settingsImportExportSubtitle =>
+      'Nhập tệp .xlsx/.csv & xuất sổ cái';
 
   @override
   String get settingsNotificationParser => 'Tự động đọc thông báo ngân hàng';
@@ -603,4 +604,93 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get budgetsDeleted => 'Đã xóa ngân sách';
+
+  @override
+  String get importExportTitle => 'Nhập & Xuất dữ liệu';
+
+  @override
+  String get importSectionTitle => 'Nhập từ Realbyte Money Manager';
+
+  @override
+  String get importSectionSubtitle =>
+      'Hỗ trợ tệp .xlsx và .csv. Dòng Transfer-Out tự động ánh xạ tài khoản nguồn/đích; các dòng trùng lặp được bỏ qua bằng mã SHA-256.';
+
+  @override
+  String get importPickFile => 'Chọn tệp .xlsx / .csv';
+
+  @override
+  String importPreviewTitle(String fileName) {
+    return 'Xem trước: $fileName';
+  }
+
+  @override
+  String get importStatReady => 'Sẵn sàng';
+
+  @override
+  String get importStatDuplicates => 'Trùng lặp';
+
+  @override
+  String get importStatErrors => 'Lỗi';
+
+  @override
+  String get importStatSkippedTransferIn => 'Bỏ qua Transfer-In';
+
+  @override
+  String get importNewAccounts => 'Tài khoản sẽ tạo mới';
+
+  @override
+  String get importNewCategories => 'Danh mục sẽ tạo mới';
+
+  @override
+  String importRowErrors(int count) {
+    return 'Các dòng bị lỗi ($count)';
+  }
+
+  @override
+  String get importSampleRows => 'Xem trước các dòng sẽ nhập';
+
+  @override
+  String importCommitButton(int count) {
+    return 'Xác nhận nhập ($count)';
+  }
+
+  @override
+  String get importNothingToImport => 'Không có dòng mới nào để nhập.';
+
+  @override
+  String importSuccessSummary(
+    int imported,
+    int duplicates,
+    int accounts,
+    int categories,
+  ) {
+    return 'Đã nhập $imported giao dịch (bỏ qua $duplicates trùng, tạo $accounts tài khoản, $categories danh mục).';
+  }
+
+  @override
+  String get exportSectionTitle => 'Xuất sổ cái';
+
+  @override
+  String get exportSectionSubtitle =>
+      'Xuất giao dịch ra Excel (.xlsx) hoặc CSV có UTF-8 BOM để mở tiếng Việt chuẩn trên Microsoft Excel.';
+
+  @override
+  String get exportScopeAll => 'Tất cả thời gian';
+
+  @override
+  String get exportScopeCycle => 'Chu kỳ hiện tại';
+
+  @override
+  String get exportXlsxButton => 'Xuất Excel (.xlsx)';
+
+  @override
+  String get exportCsvButton => 'Xuất CSV (UTF-8 BOM)';
+
+  @override
+  String get exportShareSubject => 'Bản xuất sổ cái MyMoney';
+
+  @override
+  String importErrorPrefix(int row, String message) {
+    return 'Dòng $row: $message';
+  }
 }

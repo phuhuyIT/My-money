@@ -159,7 +159,7 @@
   "settingsManageCategoriesSubtitle": "Main categories & subcategories",
   "settingsUpcomingSection": "Tools & Integrations",
   "settingsImportExport": "Realbyte Import & Export",
-  "settingsImportExportSubtitle": "Coming in Milestone 3",
+  "settingsImportExportSubtitle": "Import .xlsx/.csv backups & export ledger",
   "settingsNotificationParser": "Notification Auto-Capture",
   "settingsNotificationParserSubtitle": "Coming in Milestone 4 (Android)",
   "settingsCloudBackup": "Encrypted Google Drive Backup",
@@ -255,5 +255,76 @@
   "budgetsDeleteConfirmBody": "This removes the budget limit. Your transactions are not affected.",
   "budgetsValidationLimit": "Please enter a budget limit greater than 0.",
   "budgetsSaved": "Budget saved",
-  "budgetsDeleted": "Budget deleted"
+  "budgetsDeleted": "Budget deleted",
+  "importExportTitle": "Import & Export",
+  "importSectionTitle": "Import from Realbyte Money Manager",
+  "importSectionSubtitle": "Supports .xlsx and .csv exports. Transfer-Out rows map source and destination accounts automatically; duplicate rows are skipped via SHA-256 hash.",
+  "importPickFile": "Choose .xlsx / .csv File",
+  "importPreviewTitle": "Preview: {fileName}",
+  "@importPreviewTitle": {
+    "placeholders": {
+      "fileName": {
+        "type": "String"
+      }
+    }
+  },
+  "importStatReady": "Ready",
+  "importStatDuplicates": "Duplicates",
+  "importStatErrors": "Errors",
+  "importStatSkippedTransferIn": "Transfer-In skipped",
+  "importNewAccounts": "New accounts to create",
+  "importNewCategories": "New categories to create",
+  "importRowErrors": "Rows with errors ({count})",
+  "@importRowErrors": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "importSampleRows": "Sample rows to import",
+  "importCommitButton": "Commit Import ({count})",
+  "@importCommitButton": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "importNothingToImport": "No new rows to import.",
+  "importSuccessSummary": "Imported {imported} transactions ({duplicates} duplicates skipped, {accounts} new accounts, {categories} new categories).",
+  "@importSuccessSummary": {
+    "placeholders": {
+      "imported": {
+        "type": "int"
+      },
+      "duplicates": {
+        "type": "int"
+      },
+      "accounts": {
+        "type": "int"
+      },
+      "categories": {
+        "type": "int"
+      }
+    }
+  },
+  "exportSectionTitle": "Export Ledger",
+  "exportSectionSubtitle": "Export your transactions as Excel (.xlsx) or UTF-8 BOM CSV for Microsoft Excel compatibility.",
+  "exportScopeAll": "All Time",
+  "exportScopeCycle": "Current Cycle",
+  "exportXlsxButton": "Export Excel (.xlsx)",
+  "exportCsvButton": "Export CSV (UTF-8 BOM)",
+  "exportShareSubject": "MyMoney Ledger Export",
+  "importErrorPrefix": "Row {row}: {message}",
+  "@importErrorPrefix": {
+    "placeholders": {
+      "row": {
+        "type": "int"
+      },
+      "message": {
+        "type": "String"
+      }
+    }
+  }
 }

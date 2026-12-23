@@ -401,7 +401,8 @@ class AppLocalizationsEn extends AppLocalizations {
   String get settingsImportExport => 'Realbyte Import & Export';
 
   @override
-  String get settingsImportExportSubtitle => 'Coming in Milestone 3';
+  String get settingsImportExportSubtitle =>
+      'Import .xlsx/.csv backups & export ledger';
 
   @override
   String get settingsNotificationParser => 'Notification Auto-Capture';
@@ -604,4 +605,93 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get budgetsDeleted => 'Budget deleted';
+
+  @override
+  String get importExportTitle => 'Import & Export';
+
+  @override
+  String get importSectionTitle => 'Import from Realbyte Money Manager';
+
+  @override
+  String get importSectionSubtitle =>
+      'Supports .xlsx and .csv exports. Transfer-Out rows map source and destination accounts automatically; duplicate rows are skipped via SHA-256 hash.';
+
+  @override
+  String get importPickFile => 'Choose .xlsx / .csv File';
+
+  @override
+  String importPreviewTitle(String fileName) {
+    return 'Preview: $fileName';
+  }
+
+  @override
+  String get importStatReady => 'Ready';
+
+  @override
+  String get importStatDuplicates => 'Duplicates';
+
+  @override
+  String get importStatErrors => 'Errors';
+
+  @override
+  String get importStatSkippedTransferIn => 'Transfer-In skipped';
+
+  @override
+  String get importNewAccounts => 'New accounts to create';
+
+  @override
+  String get importNewCategories => 'New categories to create';
+
+  @override
+  String importRowErrors(int count) {
+    return 'Rows with errors ($count)';
+  }
+
+  @override
+  String get importSampleRows => 'Sample rows to import';
+
+  @override
+  String importCommitButton(int count) {
+    return 'Commit Import ($count)';
+  }
+
+  @override
+  String get importNothingToImport => 'No new rows to import.';
+
+  @override
+  String importSuccessSummary(
+    int imported,
+    int duplicates,
+    int accounts,
+    int categories,
+  ) {
+    return 'Imported $imported transactions ($duplicates duplicates skipped, $accounts new accounts, $categories new categories).';
+  }
+
+  @override
+  String get exportSectionTitle => 'Export Ledger';
+
+  @override
+  String get exportSectionSubtitle =>
+      'Export your transactions as Excel (.xlsx) or UTF-8 BOM CSV for Microsoft Excel compatibility.';
+
+  @override
+  String get exportScopeAll => 'All Time';
+
+  @override
+  String get exportScopeCycle => 'Current Cycle';
+
+  @override
+  String get exportXlsxButton => 'Export Excel (.xlsx)';
+
+  @override
+  String get exportCsvButton => 'Export CSV (UTF-8 BOM)';
+
+  @override
+  String get exportShareSubject => 'MyMoney Ledger Export';
+
+  @override
+  String importErrorPrefix(int row, String message) {
+    return 'Row $row: $message';
+  }
 }

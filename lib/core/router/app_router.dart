@@ -5,6 +5,7 @@ import 'package:material_ui/material_ui.dart';
 import '../../features/accounts/presentation/account_detail_screen.dart';
 import '../../features/accounts/presentation/accounts_screen.dart';
 import '../../features/budgets/presentation/budgets_screen.dart';
+import '../../features/import_export/presentation/import_export_screen.dart';
 import '../../features/inbox/presentation/inbox_screen.dart';
 import '../../features/settings/presentation/categories_screen.dart';
 import '../../features/settings/presentation/settings_screen.dart';
@@ -90,6 +91,11 @@ final appRouterProvider = Provider<GoRouter>((ref) {
         path: '/categories',
         parentNavigatorKey: _rootNavigatorKey,
         builder: (context, state) => const CategoriesScreen(),
+      ),
+      GoRoute(
+        path: '/import-export',
+        parentNavigatorKey: _rootNavigatorKey,
+        builder: (context, state) => const ImportExportScreen(),
       ),
       GoRoute(
         path: '/inbox',

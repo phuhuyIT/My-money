@@ -842,7 +842,7 @@ abstract class AppLocalizations {
   /// No description provided for @settingsImportExportSubtitle.
   ///
   /// In en, this message translates to:
-  /// **'Coming in Milestone 3'**
+  /// **'Import .xlsx/.csv backups & export ledger'**
   String get settingsImportExportSubtitle;
 
   /// No description provided for @settingsNotificationParser.
@@ -1210,6 +1210,155 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Budget deleted'**
   String get budgetsDeleted;
+
+  /// No description provided for @importExportTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Import & Export'**
+  String get importExportTitle;
+
+  /// No description provided for @importSectionTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Import from Realbyte Money Manager'**
+  String get importSectionTitle;
+
+  /// No description provided for @importSectionSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Supports .xlsx and .csv exports. Transfer-Out rows map source and destination accounts automatically; duplicate rows are skipped via SHA-256 hash.'**
+  String get importSectionSubtitle;
+
+  /// No description provided for @importPickFile.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose .xlsx / .csv File'**
+  String get importPickFile;
+
+  /// No description provided for @importPreviewTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Preview: {fileName}'**
+  String importPreviewTitle(String fileName);
+
+  /// No description provided for @importStatReady.
+  ///
+  /// In en, this message translates to:
+  /// **'Ready'**
+  String get importStatReady;
+
+  /// No description provided for @importStatDuplicates.
+  ///
+  /// In en, this message translates to:
+  /// **'Duplicates'**
+  String get importStatDuplicates;
+
+  /// No description provided for @importStatErrors.
+  ///
+  /// In en, this message translates to:
+  /// **'Errors'**
+  String get importStatErrors;
+
+  /// No description provided for @importStatSkippedTransferIn.
+  ///
+  /// In en, this message translates to:
+  /// **'Transfer-In skipped'**
+  String get importStatSkippedTransferIn;
+
+  /// No description provided for @importNewAccounts.
+  ///
+  /// In en, this message translates to:
+  /// **'New accounts to create'**
+  String get importNewAccounts;
+
+  /// No description provided for @importNewCategories.
+  ///
+  /// In en, this message translates to:
+  /// **'New categories to create'**
+  String get importNewCategories;
+
+  /// No description provided for @importRowErrors.
+  ///
+  /// In en, this message translates to:
+  /// **'Rows with errors ({count})'**
+  String importRowErrors(int count);
+
+  /// No description provided for @importSampleRows.
+  ///
+  /// In en, this message translates to:
+  /// **'Sample rows to import'**
+  String get importSampleRows;
+
+  /// No description provided for @importCommitButton.
+  ///
+  /// In en, this message translates to:
+  /// **'Commit Import ({count})'**
+  String importCommitButton(int count);
+
+  /// No description provided for @importNothingToImport.
+  ///
+  /// In en, this message translates to:
+  /// **'No new rows to import.'**
+  String get importNothingToImport;
+
+  /// No description provided for @importSuccessSummary.
+  ///
+  /// In en, this message translates to:
+  /// **'Imported {imported} transactions ({duplicates} duplicates skipped, {accounts} new accounts, {categories} new categories).'**
+  String importSuccessSummary(
+    int imported,
+    int duplicates,
+    int accounts,
+    int categories,
+  );
+
+  /// No description provided for @exportSectionTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Export Ledger'**
+  String get exportSectionTitle;
+
+  /// No description provided for @exportSectionSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Export your transactions as Excel (.xlsx) or UTF-8 BOM CSV for Microsoft Excel compatibility.'**
+  String get exportSectionSubtitle;
+
+  /// No description provided for @exportScopeAll.
+  ///
+  /// In en, this message translates to:
+  /// **'All Time'**
+  String get exportScopeAll;
+
+  /// No description provided for @exportScopeCycle.
+  ///
+  /// In en, this message translates to:
+  /// **'Current Cycle'**
+  String get exportScopeCycle;
+
+  /// No description provided for @exportXlsxButton.
+  ///
+  /// In en, this message translates to:
+  /// **'Export Excel (.xlsx)'**
+  String get exportXlsxButton;
+
+  /// No description provided for @exportCsvButton.
+  ///
+  /// In en, this message translates to:
+  /// **'Export CSV (UTF-8 BOM)'**
+  String get exportCsvButton;
+
+  /// No description provided for @exportShareSubject.
+  ///
+  /// In en, this message translates to:
+  /// **'MyMoney Ledger Export'**
+  String get exportShareSubject;
+
+  /// No description provided for @importErrorPrefix.
+  ///
+  /// In en, this message translates to:
+  /// **'Row {row}: {message}'**
+  String importErrorPrefix(int row, String message);
 }
 
 class _AppLocalizationsDelegate

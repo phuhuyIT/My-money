@@ -34,10 +34,10 @@ Check off `[x]` as each task and its verification pass.
 ---
 
 ## Milestone 3 — Realbyte Import & Excel/CSV Export
-- [ ] Build `lib/features/import_export/data/realbyte_import_service.dart` (`.xlsx` & `.csv`, `Transfer-Out` account-pair mapping, SHA-256 `dedupHash`, dry-run `ImportPreview`, atomic `commitImport`)
-- [ ] Build `lib/features/import_export/data/ledger_export_service.dart` (`.xlsx` & UTF-8 BOM `.csv` + `share_plus`)
-- [ ] Build `lib/features/import_export/presentation/import_export_screen.dart`
-- [ ] Write & pass `test/features/realbyte_import_export_test.dart`
+- [x] Build `lib/features/import_export/data/realbyte_import_service.dart` (`.xlsx` & `.csv`, `Transfer-Out` account-pair mapping, SHA-256 `dedupHash`, dry-run `ImportPreview`, atomic `commitImport`)
+- [x] Build `lib/features/import_export/data/ledger_export_service.dart` (`.xlsx` & UTF-8 BOM `.csv` + `share_plus`)
+- [x] Build `lib/features/import_export/presentation/import_export_screen.dart`
+- [x] Write & pass `test/features/realbyte_import_export_test.dart`
 
 ---
 

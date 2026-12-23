@@ -159,7 +159,7 @@
   "settingsManageCategoriesSubtitle": "Danh mục chính & danh mục con",
   "settingsUpcomingSection": "Công cụ & Tích hợp",
   "settingsImportExport": "Nhập Realbyte & Xuất Excel/CSV",
-  "settingsImportExportSubtitle": "Sẽ có ở Milestone 3",
+  "settingsImportExportSubtitle": "Nhập tệp .xlsx/.csv & xuất sổ cái",
   "settingsNotificationParser": "Tự động đọc thông báo ngân hàng",
   "settingsNotificationParserSubtitle": "Sẽ có ở Milestone 4 (Android)",
   "settingsCloudBackup": "Sao lưu Google Drive mã hóa",
@@ -255,5 +255,76 @@
   "budgetsDeleteConfirmBody": "Thao tác này chỉ xóa hạn mức ngân sách, không ảnh hưởng đến giao dịch.",
   "budgetsValidationLimit": "Vui lòng nhập hạn mức lớn hơn 0.",
   "budgetsSaved": "Đã lưu ngân sách",
-  "budgetsDeleted": "Đã xóa ngân sách"
+  "budgetsDeleted": "Đã xóa ngân sách",
+  "importExportTitle": "Nhập & Xuất dữ liệu",
+  "importSectionTitle": "Nhập từ Realbyte Money Manager",
+  "importSectionSubtitle": "Hỗ trợ tệp .xlsx và .csv. Dòng Transfer-Out tự động ánh xạ tài khoản nguồn/đích; các dòng trùng lặp được bỏ qua bằng mã SHA-256.",
+  "importPickFile": "Chọn tệp .xlsx / .csv",
+  "importPreviewTitle": "Xem trước: {fileName}",
+  "@importPreviewTitle": {
+    "placeholders": {
+      "fileName": {
+        "type": "String"
+      }
+    }
+  },
+  "importStatReady": "Sẵn sàng",
+  "importStatDuplicates": "Trùng lặp",
+  "importStatErrors": "Lỗi",
+  "importStatSkippedTransferIn": "Bỏ qua Transfer-In",
+  "importNewAccounts": "Tài khoản sẽ tạo mới",
+  "importNewCategories": "Danh mục sẽ tạo mới",
+  "importRowErrors": "Các dòng bị lỗi ({count})",
+  "@importRowErrors": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "importSampleRows": "Xem trước các dòng sẽ nhập",
+  "importCommitButton": "Xác nhận nhập ({count})",
+  "@importCommitButton": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "importNothingToImport": "Không có dòng mới nào để nhập.",
+  "importSuccessSummary": "Đã nhập {imported} giao dịch (bỏ qua {duplicates} trùng, tạo {accounts} tài khoản, {categories} danh mục).",
+  "@importSuccessSummary": {
+    "placeholders": {
+      "imported": {
+        "type": "int"
+      },
+      "duplicates": {
+        "type": "int"
+      },
+      "accounts": {
+        "type": "int"
+      },
+      "categories": {
+        "type": "int"
+      }
+    }
+  },
+  "exportSectionTitle": "Xuất sổ cái",
+  "exportSectionSubtitle": "Xuất giao dịch ra Excel (.xlsx) hoặc CSV có UTF-8 BOM để mở tiếng Việt chuẩn trên Microsoft Excel.",
+  "exportScopeAll": "Tất cả thời gian",
+  "exportScopeCycle": "Chu kỳ hiện tại",
+  "exportXlsxButton": "Xuất Excel (.xlsx)",
+  "exportCsvButton": "Xuất CSV (UTF-8 BOM)",
+  "exportShareSubject": "Bản xuất sổ cái MyMoney",
+  "importErrorPrefix": "Dòng {row}: {message}",
+  "@importErrorPrefix": {
+    "placeholders": {
+      "row": {
+        "type": "int"
+      },
+      "message": {
+        "type": "String"
+      }
+    }
+  }
 }
