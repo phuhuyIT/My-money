@@ -12,3 +12,5 @@ export PUB_CACHE="$_MM_ROOT_DIR/.tool_cache/pub"
 export GRADLE_USER_HOME="$_MM_ROOT_DIR/.tool_cache/gradle"
 
 export PATH="/home/mjphuhuy/.local/opt/flutter/bin:$JAVA_HOME/bin:$ANDROID_HOME/cmdline-tools/latest/bin:$ANDROID_HOME/platform-tools:$PATH"
+export NO_PROXY="${NO_PROXY:+$NO_PROXY,}127.0.0.1,localhost"
+export no_proxy="$NO_PROXY"

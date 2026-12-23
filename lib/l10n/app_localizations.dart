@@ -124,6 +124,840 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Budgets'**
   String get navBudgets;
+
+  /// No description provided for @actionSave.
+  ///
+  /// In en, this message translates to:
+  /// **'Save'**
+  String get actionSave;
+
+  /// No description provided for @actionCancel.
+  ///
+  /// In en, this message translates to:
+  /// **'Cancel'**
+  String get actionCancel;
+
+  /// No description provided for @actionDelete.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete'**
+  String get actionDelete;
+
+  /// No description provided for @actionEdit.
+  ///
+  /// In en, this message translates to:
+  /// **'Edit'**
+  String get actionEdit;
+
+  /// No description provided for @actionAdd.
+  ///
+  /// In en, this message translates to:
+  /// **'Add'**
+  String get actionAdd;
+
+  /// No description provided for @actionClose.
+  ///
+  /// In en, this message translates to:
+  /// **'Close'**
+  String get actionClose;
+
+  /// No description provided for @actionClear.
+  ///
+  /// In en, this message translates to:
+  /// **'Clear'**
+  String get actionClear;
+
+  /// No description provided for @actionReset.
+  ///
+  /// In en, this message translates to:
+  /// **'Reset'**
+  String get actionReset;
+
+  /// No description provided for @actionArchive.
+  ///
+  /// In en, this message translates to:
+  /// **'Archive'**
+  String get actionArchive;
+
+  /// No description provided for @actionRestore.
+  ///
+  /// In en, this message translates to:
+  /// **'Restore'**
+  String get actionRestore;
+
+  /// No description provided for @actionConfirm.
+  ///
+  /// In en, this message translates to:
+  /// **'Confirm'**
+  String get actionConfirm;
+
+  /// No description provided for @commonAll.
+  ///
+  /// In en, this message translates to:
+  /// **'All'**
+  String get commonAll;
+
+  /// No description provided for @commonToday.
+  ///
+  /// In en, this message translates to:
+  /// **'Today'**
+  String get commonToday;
+
+  /// No description provided for @commonUnknown.
+  ///
+  /// In en, this message translates to:
+  /// **'Unknown'**
+  String get commonUnknown;
+
+  /// No description provided for @commonNotes.
+  ///
+  /// In en, this message translates to:
+  /// **'Note'**
+  String get commonNotes;
+
+  /// No description provided for @commonDate.
+  ///
+  /// In en, this message translates to:
+  /// **'Date'**
+  String get commonDate;
+
+  /// No description provided for @commonTime.
+  ///
+  /// In en, this message translates to:
+  /// **'Time'**
+  String get commonTime;
+
+  /// No description provided for @commonAmount.
+  ///
+  /// In en, this message translates to:
+  /// **'Amount'**
+  String get commonAmount;
+
+  /// No description provided for @commonErrorGeneric.
+  ///
+  /// In en, this message translates to:
+  /// **'Something went wrong: {error}'**
+  String commonErrorGeneric(String error);
+
+  /// No description provided for @txTypeExpense.
+  ///
+  /// In en, this message translates to:
+  /// **'Expense'**
+  String get txTypeExpense;
+
+  /// No description provided for @txTypeIncome.
+  ///
+  /// In en, this message translates to:
+  /// **'Income'**
+  String get txTypeIncome;
+
+  /// No description provided for @txTypeTransfer.
+  ///
+  /// In en, this message translates to:
+  /// **'Transfer'**
+  String get txTypeTransfer;
+
+  /// No description provided for @txTypeAdjustment.
+  ///
+  /// In en, this message translates to:
+  /// **'Balance Adjustment'**
+  String get txTypeAdjustment;
+
+  /// No description provided for @txSummaryIncome.
+  ///
+  /// In en, this message translates to:
+  /// **'Income'**
+  String get txSummaryIncome;
+
+  /// No description provided for @txSummaryExpense.
+  ///
+  /// In en, this message translates to:
+  /// **'Expense'**
+  String get txSummaryExpense;
+
+  /// No description provided for @txSummaryNet.
+  ///
+  /// In en, this message translates to:
+  /// **'Net'**
+  String get txSummaryNet;
+
+  /// No description provided for @txViewDaily.
+  ///
+  /// In en, this message translates to:
+  /// **'Daily'**
+  String get txViewDaily;
+
+  /// No description provided for @txViewCalendar.
+  ///
+  /// In en, this message translates to:
+  /// **'Calendar'**
+  String get txViewCalendar;
+
+  /// No description provided for @txSearchHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Search notes, categories, accounts...'**
+  String get txSearchHint;
+
+  /// No description provided for @txFilterAccount.
+  ///
+  /// In en, this message translates to:
+  /// **'Account'**
+  String get txFilterAccount;
+
+  /// No description provided for @txFilterCategory.
+  ///
+  /// In en, this message translates to:
+  /// **'Category'**
+  String get txFilterCategory;
+
+  /// No description provided for @txFilterAllAccounts.
+  ///
+  /// In en, this message translates to:
+  /// **'All accounts'**
+  String get txFilterAllAccounts;
+
+  /// No description provided for @txFilterAllCategories.
+  ///
+  /// In en, this message translates to:
+  /// **'All categories'**
+  String get txFilterAllCategories;
+
+  /// No description provided for @txEmptyTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'No transactions in this cycle'**
+  String get txEmptyTitle;
+
+  /// No description provided for @txEmptySubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Tap + to record an expense, income, or transfer.'**
+  String get txEmptySubtitle;
+
+  /// No description provided for @txDayEmpty.
+  ///
+  /// In en, this message translates to:
+  /// **'No transactions on this day'**
+  String get txDayEmpty;
+
+  /// No description provided for @txCyclePrevious.
+  ///
+  /// In en, this message translates to:
+  /// **'Previous cycle'**
+  String get txCyclePrevious;
+
+  /// No description provided for @txCycleNext.
+  ///
+  /// In en, this message translates to:
+  /// **'Next cycle'**
+  String get txCycleNext;
+
+  /// No description provided for @txCycleJumpCurrent.
+  ///
+  /// In en, this message translates to:
+  /// **'Jump to current cycle'**
+  String get txCycleJumpCurrent;
+
+  /// No description provided for @txDeleteConfirmTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete transaction?'**
+  String get txDeleteConfirmTitle;
+
+  /// No description provided for @txDeleteConfirmBody.
+  ///
+  /// In en, this message translates to:
+  /// **'This will permanently remove the transaction and recalculate account balances.'**
+  String get txDeleteConfirmBody;
+
+  /// No description provided for @fastEntryNewTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'New Transaction'**
+  String get fastEntryNewTitle;
+
+  /// No description provided for @fastEntryEditTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Edit Transaction'**
+  String get fastEntryEditTitle;
+
+  /// No description provided for @fastEntryAccount.
+  ///
+  /// In en, this message translates to:
+  /// **'Account'**
+  String get fastEntryAccount;
+
+  /// No description provided for @fastEntryFromAccount.
+  ///
+  /// In en, this message translates to:
+  /// **'From Account'**
+  String get fastEntryFromAccount;
+
+  /// No description provided for @fastEntryToAccount.
+  ///
+  /// In en, this message translates to:
+  /// **'To Account'**
+  String get fastEntryToAccount;
+
+  /// No description provided for @fastEntryCategory.
+  ///
+  /// In en, this message translates to:
+  /// **'Category'**
+  String get fastEntryCategory;
+
+  /// No description provided for @fastEntrySelectCategory.
+  ///
+  /// In en, this message translates to:
+  /// **'Select category'**
+  String get fastEntrySelectCategory;
+
+  /// No description provided for @fastEntryNoteHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Add a note (optional)'**
+  String get fastEntryNoteHint;
+
+  /// No description provided for @fastEntryReceipt.
+  ///
+  /// In en, this message translates to:
+  /// **'Receipt'**
+  String get fastEntryReceipt;
+
+  /// No description provided for @fastEntryAttachReceipt.
+  ///
+  /// In en, this message translates to:
+  /// **'Attach photo'**
+  String get fastEntryAttachReceipt;
+
+  /// No description provided for @fastEntryCamera.
+  ///
+  /// In en, this message translates to:
+  /// **'Take photo'**
+  String get fastEntryCamera;
+
+  /// No description provided for @fastEntryGallery.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose from gallery'**
+  String get fastEntryGallery;
+
+  /// No description provided for @fastEntryRemoveReceipt.
+  ///
+  /// In en, this message translates to:
+  /// **'Remove'**
+  String get fastEntryRemoveReceipt;
+
+  /// No description provided for @fastEntryViewReceipt.
+  ///
+  /// In en, this message translates to:
+  /// **'View receipt'**
+  String get fastEntryViewReceipt;
+
+  /// No description provided for @fastEntryReceiptLoadError.
+  ///
+  /// In en, this message translates to:
+  /// **'Unable to display receipt image.'**
+  String get fastEntryReceiptLoadError;
+
+  /// No description provided for @fastEntryValidationAmount.
+  ///
+  /// In en, this message translates to:
+  /// **'Please enter an amount greater than 0.'**
+  String get fastEntryValidationAmount;
+
+  /// No description provided for @fastEntryValidationAccounts.
+  ///
+  /// In en, this message translates to:
+  /// **'Please select an account.'**
+  String get fastEntryValidationAccounts;
+
+  /// No description provided for @fastEntryValidationTransferSame.
+  ///
+  /// In en, this message translates to:
+  /// **'Source and destination accounts must be different.'**
+  String get fastEntryValidationTransferSame;
+
+  /// No description provided for @fastEntryValidationCategory.
+  ///
+  /// In en, this message translates to:
+  /// **'Please select a category.'**
+  String get fastEntryValidationCategory;
+
+  /// No description provided for @fastEntryAdjustmentReadonlyNotice.
+  ///
+  /// In en, this message translates to:
+  /// **'Balance adjustments cannot be converted to other types. You can delete this adjustment or create a new reconciliation.'**
+  String get fastEntryAdjustmentReadonlyNotice;
+
+  /// No description provided for @fastEntrySaved.
+  ///
+  /// In en, this message translates to:
+  /// **'Transaction saved'**
+  String get fastEntrySaved;
+
+  /// No description provided for @fastEntryDeleted.
+  ///
+  /// In en, this message translates to:
+  /// **'Transaction deleted'**
+  String get fastEntryDeleted;
+
+  /// No description provided for @categoryPickerTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose Category'**
+  String get categoryPickerTitle;
+
+  /// No description provided for @categoryUseParent.
+  ///
+  /// In en, this message translates to:
+  /// **'Use \"{name}\" directly'**
+  String categoryUseParent(String name);
+
+  /// No description provided for @accountsNetWorth.
+  ///
+  /// In en, this message translates to:
+  /// **'Net Worth'**
+  String get accountsNetWorth;
+
+  /// No description provided for @accountsAssets.
+  ///
+  /// In en, this message translates to:
+  /// **'Assets'**
+  String get accountsAssets;
+
+  /// No description provided for @accountsLiabilities.
+  ///
+  /// In en, this message translates to:
+  /// **'Liabilities'**
+  String get accountsLiabilities;
+
+  /// No description provided for @accountsQuickTransfer.
+  ///
+  /// In en, this message translates to:
+  /// **'Quick Transfer'**
+  String get accountsQuickTransfer;
+
+  /// No description provided for @accountsAddAccount.
+  ///
+  /// In en, this message translates to:
+  /// **'Add Account'**
+  String get accountsAddAccount;
+
+  /// No description provided for @accountsEditAccount.
+  ///
+  /// In en, this message translates to:
+  /// **'Edit Account'**
+  String get accountsEditAccount;
+
+  /// No description provided for @accountsGroupCash.
+  ///
+  /// In en, this message translates to:
+  /// **'Cash'**
+  String get accountsGroupCash;
+
+  /// No description provided for @accountsGroupBank.
+  ///
+  /// In en, this message translates to:
+  /// **'Bank'**
+  String get accountsGroupBank;
+
+  /// No description provided for @accountsGroupEwallet.
+  ///
+  /// In en, this message translates to:
+  /// **'E-Wallet'**
+  String get accountsGroupEwallet;
+
+  /// No description provided for @accountsGroupSavings.
+  ///
+  /// In en, this message translates to:
+  /// **'Savings'**
+  String get accountsGroupSavings;
+
+  /// No description provided for @accountsArchivedSection.
+  ///
+  /// In en, this message translates to:
+  /// **'Archived Accounts ({count})'**
+  String accountsArchivedSection(int count);
+
+  /// No description provided for @accountsEmpty.
+  ///
+  /// In en, this message translates to:
+  /// **'No active accounts yet. Add one to get started.'**
+  String get accountsEmpty;
+
+  /// No description provided for @accountFormName.
+  ///
+  /// In en, this message translates to:
+  /// **'Account Name'**
+  String get accountFormName;
+
+  /// No description provided for @accountFormNameHint.
+  ///
+  /// In en, this message translates to:
+  /// **'e.g. Vietcombank, MoMo, Cash Wallet'**
+  String get accountFormNameHint;
+
+  /// No description provided for @accountFormNameRequired.
+  ///
+  /// In en, this message translates to:
+  /// **'Account name is required.'**
+  String get accountFormNameRequired;
+
+  /// No description provided for @accountFormGroup.
+  ///
+  /// In en, this message translates to:
+  /// **'Account Group'**
+  String get accountFormGroup;
+
+  /// No description provided for @accountFormInitialBalance.
+  ///
+  /// In en, this message translates to:
+  /// **'Initial Balance (VND)'**
+  String get accountFormInitialBalance;
+
+  /// No description provided for @accountFormInitialBalanceInvalid.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter a valid whole VND amount.'**
+  String get accountFormInitialBalanceInvalid;
+
+  /// No description provided for @accountFormIncludeNetWorth.
+  ///
+  /// In en, this message translates to:
+  /// **'Include in Net Worth'**
+  String get accountFormIncludeNetWorth;
+
+  /// No description provided for @accountFormIncludeNetWorthSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Count this account toward total Net Worth'**
+  String get accountFormIncludeNetWorthSubtitle;
+
+  /// No description provided for @accountFormColor.
+  ///
+  /// In en, this message translates to:
+  /// **'Color'**
+  String get accountFormColor;
+
+  /// No description provided for @accountFormIcon.
+  ///
+  /// In en, this message translates to:
+  /// **'Icon'**
+  String get accountFormIcon;
+
+  /// No description provided for @accountDetailNotFound.
+  ///
+  /// In en, this message translates to:
+  /// **'Account not found'**
+  String get accountDetailNotFound;
+
+  /// No description provided for @accountDetailInitialBalance.
+  ///
+  /// In en, this message translates to:
+  /// **'Initial Balance'**
+  String get accountDetailInitialBalance;
+
+  /// No description provided for @accountDetailCurrentBalance.
+  ///
+  /// In en, this message translates to:
+  /// **'Current Balance'**
+  String get accountDetailCurrentBalance;
+
+  /// No description provided for @accountDetailExcludedNetWorth.
+  ///
+  /// In en, this message translates to:
+  /// **'Excluded from Net Worth'**
+  String get accountDetailExcludedNetWorth;
+
+  /// No description provided for @accountDetailReconcile.
+  ///
+  /// In en, this message translates to:
+  /// **'Reconcile Balance'**
+  String get accountDetailReconcile;
+
+  /// No description provided for @accountDetailTransactions.
+  ///
+  /// In en, this message translates to:
+  /// **'Account Ledger'**
+  String get accountDetailTransactions;
+
+  /// No description provided for @accountDetailNoTransactions.
+  ///
+  /// In en, this message translates to:
+  /// **'No transactions for this account yet.'**
+  String get accountDetailNoTransactions;
+
+  /// No description provided for @reconcileTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Reconcile Balance'**
+  String get reconcileTitle;
+
+  /// No description provided for @reconcileCurrentBalance.
+  ///
+  /// In en, this message translates to:
+  /// **'Current recorded balance'**
+  String get reconcileCurrentBalance;
+
+  /// No description provided for @reconcileTargetBalance.
+  ///
+  /// In en, this message translates to:
+  /// **'Actual balance (VND)'**
+  String get reconcileTargetBalance;
+
+  /// No description provided for @reconcileDeltaPreview.
+  ///
+  /// In en, this message translates to:
+  /// **'Adjustment entry: {delta}'**
+  String reconcileDeltaPreview(String delta);
+
+  /// No description provided for @reconcileNoChange.
+  ///
+  /// In en, this message translates to:
+  /// **'Balance already matches actual amount.'**
+  String get reconcileNoChange;
+
+  /// No description provided for @reconcileNoteHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Reason (e.g. Cash count, bank interest)'**
+  String get reconcileNoteHint;
+
+  /// No description provided for @reconcileDefaultNote.
+  ///
+  /// In en, this message translates to:
+  /// **'Balance reconciliation'**
+  String get reconcileDefaultNote;
+
+  /// No description provided for @reconcileSuccess.
+  ///
+  /// In en, this message translates to:
+  /// **'Balance reconciled'**
+  String get reconcileSuccess;
+
+  /// No description provided for @settingsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Settings'**
+  String get settingsTitle;
+
+  /// No description provided for @settingsGeneralSection.
+  ///
+  /// In en, this message translates to:
+  /// **'General'**
+  String get settingsGeneralSection;
+
+  /// No description provided for @settingsLanguage.
+  ///
+  /// In en, this message translates to:
+  /// **'Language'**
+  String get settingsLanguage;
+
+  /// No description provided for @settingsLanguageSystem.
+  ///
+  /// In en, this message translates to:
+  /// **'System default'**
+  String get settingsLanguageSystem;
+
+  /// No description provided for @settingsLanguageEn.
+  ///
+  /// In en, this message translates to:
+  /// **'English'**
+  String get settingsLanguageEn;
+
+  /// No description provided for @settingsLanguageVi.
+  ///
+  /// In en, this message translates to:
+  /// **'Tiếng Việt'**
+  String get settingsLanguageVi;
+
+  /// No description provided for @settingsTheme.
+  ///
+  /// In en, this message translates to:
+  /// **'Appearance'**
+  String get settingsTheme;
+
+  /// No description provided for @settingsThemeSystem.
+  ///
+  /// In en, this message translates to:
+  /// **'System'**
+  String get settingsThemeSystem;
+
+  /// No description provided for @settingsThemeLight.
+  ///
+  /// In en, this message translates to:
+  /// **'Light'**
+  String get settingsThemeLight;
+
+  /// No description provided for @settingsThemeDark.
+  ///
+  /// In en, this message translates to:
+  /// **'Dark'**
+  String get settingsThemeDark;
+
+  /// No description provided for @settingsMonthStartDay.
+  ///
+  /// In en, this message translates to:
+  /// **'Month Start Day'**
+  String get settingsMonthStartDay;
+
+  /// No description provided for @settingsMonthStartDaySubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Cycle starts on day {day} of each month'**
+  String settingsMonthStartDaySubtitle(int day);
+
+  /// No description provided for @settingsLedgerSection.
+  ///
+  /// In en, this message translates to:
+  /// **'Ledger & Categories'**
+  String get settingsLedgerSection;
+
+  /// No description provided for @settingsManageCategories.
+  ///
+  /// In en, this message translates to:
+  /// **'Manage Categories'**
+  String get settingsManageCategories;
+
+  /// No description provided for @settingsManageCategoriesSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Main categories & subcategories'**
+  String get settingsManageCategoriesSubtitle;
+
+  /// No description provided for @settingsUpcomingSection.
+  ///
+  /// In en, this message translates to:
+  /// **'Tools & Integrations'**
+  String get settingsUpcomingSection;
+
+  /// No description provided for @settingsImportExport.
+  ///
+  /// In en, this message translates to:
+  /// **'Realbyte Import & Export'**
+  String get settingsImportExport;
+
+  /// No description provided for @settingsImportExportSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Coming in Milestone 3'**
+  String get settingsImportExportSubtitle;
+
+  /// No description provided for @settingsNotificationParser.
+  ///
+  /// In en, this message translates to:
+  /// **'Notification Auto-Capture'**
+  String get settingsNotificationParser;
+
+  /// No description provided for @settingsNotificationParserSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Coming in Milestone 4 (Android)'**
+  String get settingsNotificationParserSubtitle;
+
+  /// No description provided for @settingsCloudBackup.
+  ///
+  /// In en, this message translates to:
+  /// **'Encrypted Google Drive Backup'**
+  String get settingsCloudBackup;
+
+  /// No description provided for @settingsCloudBackupSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Coming in Milestone 5'**
+  String get settingsCloudBackupSubtitle;
+
+  /// No description provided for @categoriesTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Categories'**
+  String get categoriesTitle;
+
+  /// No description provided for @categoriesAddMain.
+  ///
+  /// In en, this message translates to:
+  /// **'Add Main Category'**
+  String get categoriesAddMain;
+
+  /// No description provided for @categoriesAddSub.
+  ///
+  /// In en, this message translates to:
+  /// **'Add Subcategory'**
+  String get categoriesAddSub;
+
+  /// No description provided for @categoriesEdit.
+  ///
+  /// In en, this message translates to:
+  /// **'Edit Category'**
+  String get categoriesEdit;
+
+  /// No description provided for @categoriesNameEn.
+  ///
+  /// In en, this message translates to:
+  /// **'Name (English)'**
+  String get categoriesNameEn;
+
+  /// No description provided for @categoriesNameVi.
+  ///
+  /// In en, this message translates to:
+  /// **'Name (Vietnamese)'**
+  String get categoriesNameVi;
+
+  /// No description provided for @categoriesNameRequired.
+  ///
+  /// In en, this message translates to:
+  /// **'Both English and Vietnamese names are required.'**
+  String get categoriesNameRequired;
+
+  /// No description provided for @categoriesParentLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Parent: {name}'**
+  String categoriesParentLabel(String name);
+
+  /// No description provided for @categoriesEmpty.
+  ///
+  /// In en, this message translates to:
+  /// **'No categories found.'**
+  String get categoriesEmpty;
+
+  /// No description provided for @inboxTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Review Inbox'**
+  String get inboxTitle;
+
+  /// No description provided for @inboxPendingCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} pending drafts'**
+  String inboxPendingCount(int count);
+
+  /// No description provided for @inboxPlaceholderBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Android Notification Auto-Capture & Review Inbox will be enabled in Milestone 4.'**
+  String get inboxPlaceholderBody;
+
+  /// No description provided for @statsPlaceholderBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Interactive spending donut chart & 6/12-month cash flow bars will be built in Milestone 2.'**
+  String get statsPlaceholderBody;
+
+  /// No description provided for @budgetsPlaceholderBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Overall & category monthly budgets with subcategory rollups will be built in Milestone 2.'**
+  String get budgetsPlaceholderBody;
+
+  /// No description provided for @quickAddTooltip.
+  ///
+  /// In en, this message translates to:
+  /// **'Add transaction'**
+  String get quickAddTooltip;
 }
 
 class _AppLocalizationsDelegate

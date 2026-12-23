@@ -4,5 +4,193 @@
   "navTransactions": "Giao dịch",
   "navStats": "Thống kê",
   "navAccounts": "Tài khoản",
-  "navBudgets": "Ngân sách"
+  "navBudgets": "Ngân sách",
+  "actionSave": "Lưu",
+  "actionCancel": "Hủy",
+  "actionDelete": "Xóa",
+  "actionEdit": "Sửa",
+  "actionAdd": "Thêm",
+  "actionClose": "Đóng",
+  "actionClear": "Xóa hết",
+  "actionReset": "Đặt lại",
+  "actionArchive": "Lưu trữ",
+  "actionRestore": "Khôi phục",
+  "actionConfirm": "Xác nhận",
+  "commonAll": "Tất cả",
+  "commonToday": "Hôm nay",
+  "commonUnknown": "Không rõ",
+  "commonNotes": "Ghi chú",
+  "commonDate": "Ngày",
+  "commonTime": "Giờ",
+  "commonAmount": "Số tiền",
+  "commonErrorGeneric": "Đã xảy ra lỗi: {error}",
+  "@commonErrorGeneric": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "txTypeExpense": "Chi tiêu",
+  "txTypeIncome": "Thu nhập",
+  "txTypeTransfer": "Chuyển khoản",
+  "txTypeAdjustment": "Điều chỉnh số dư",
+  "txSummaryIncome": "Thu nhập",
+  "txSummaryExpense": "Chi tiêu",
+  "txSummaryNet": "Chênh lệch",
+  "txViewDaily": "Danh sách",
+  "txViewCalendar": "Lịch",
+  "txSearchHint": "Tìm ghi chú, danh mục, tài khoản...",
+  "txFilterAccount": "Tài khoản",
+  "txFilterCategory": "Danh mục",
+  "txFilterAllAccounts": "Tất cả tài khoản",
+  "txFilterAllCategories": "Tất cả danh mục",
+  "txEmptyTitle": "Chưa có giao dịch trong kỳ này",
+  "txEmptySubtitle": "Nhấn + để ghi chép chi tiêu, thu nhập hoặc chuyển khoản.",
+  "txDayEmpty": "Không có giao dịch trong ngày này",
+  "txCyclePrevious": "Kỳ trước",
+  "txCycleNext": "Kỳ sau",
+  "txCycleJumpCurrent": "Về kỳ hiện tại",
+  "txDeleteConfirmTitle": "Xóa giao dịch?",
+  "txDeleteConfirmBody": "Giao dịch sẽ bị xóa vĩnh viễn và số dư tài khoản sẽ được tính lại.",
+  "fastEntryNewTitle": "Giao dịch mới",
+  "fastEntryEditTitle": "Sửa giao dịch",
+  "fastEntryAccount": "Tài khoản",
+  "fastEntryFromAccount": "Từ tài khoản",
+  "fastEntryToAccount": "Đến tài khoản",
+  "fastEntryCategory": "Danh mục",
+  "fastEntrySelectCategory": "Chọn danh mục",
+  "fastEntryNoteHint": "Thêm ghi chú (tùy chọn)",
+  "fastEntryReceipt": "Hóa đơn",
+  "fastEntryAttachReceipt": "Đính kèm ảnh",
+  "fastEntryCamera": "Chụp ảnh",
+  "fastEntryGallery": "Chọn từ thư viện",
+  "fastEntryRemoveReceipt": "Gỡ bỏ",
+  "fastEntryViewReceipt": "Xem ảnh hóa đơn",
+  "fastEntryReceiptLoadError": "Không thể hiển thị ảnh hóa đơn.",
+  "fastEntryValidationAmount": "Vui lòng nhập số tiền lớn hơn 0.",
+  "fastEntryValidationAccounts": "Vui lòng chọn tài khoản.",
+  "fastEntryValidationTransferSame": "Tài khoản nguồn và đích phải khác nhau.",
+  "fastEntryValidationCategory": "Vui lòng chọn danh mục.",
+  "fastEntryAdjustmentReadonlyNotice": "Không thể đổi giao dịch điều chỉnh sang loại khác. Bạn có thể xóa hoặc đối soát lại số dư.",
+  "fastEntrySaved": "Đã lưu giao dịch",
+  "fastEntryDeleted": "Đã xóa giao dịch",
+  "categoryPickerTitle": "Chọn danh mục",
+  "categoryUseParent": "Dùng trực tiếp \"{name}\"",
+  "@categoryUseParent": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "accountsNetWorth": "Tổng tài sản ròng",
+  "accountsAssets": "Tài sản",
+  "accountsLiabilities": "Nợ",
+  "accountsQuickTransfer": "Chuyển khoản nhanh",
+  "accountsAddAccount": "Thêm tài khoản",
+  "accountsEditAccount": "Sửa tài khoản",
+  "accountsGroupCash": "Tiền mặt",
+  "accountsGroupBank": "Ngân hàng",
+  "accountsGroupEwallet": "Ví điện tử",
+  "accountsGroupSavings": "Tiết kiệm",
+  "accountsArchivedSection": "Tài khoản đã lưu trữ ({count})",
+  "@accountsArchivedSection": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "accountsEmpty": "Chưa có tài khoản hoạt động. Hãy thêm tài khoản mới.",
+  "accountFormName": "Tên tài khoản",
+  "accountFormNameHint": "VD: Vietcombank, MoMo, Ví tiền mặt",
+  "accountFormNameRequired": "Vui lòng nhập tên tài khoản.",
+  "accountFormGroup": "Nhóm tài khoản",
+  "accountFormInitialBalance": "Số dư ban đầu (VND)",
+  "accountFormInitialBalanceInvalid": "Vui lòng nhập số tiền VND nguyên hợp lệ.",
+  "accountFormIncludeNetWorth": "Tính vào tổng tài sản ròng",
+  "accountFormIncludeNetWorthSubtitle": "Bao gồm tài khoản này trong tổng Net Worth",
+  "accountFormColor": "Màu sắc",
+  "accountFormIcon": "Biểu tượng",
+  "accountDetailNotFound": "Không tìm thấy tài khoản",
+  "accountDetailInitialBalance": "Số dư ban đầu",
+  "accountDetailCurrentBalance": "Số dư hiện tại",
+  "accountDetailExcludedNetWorth": "Không tính vào tài sản ròng",
+  "accountDetailReconcile": "Đối soát số dư",
+  "accountDetailTransactions": "Sổ cái tài khoản",
+  "accountDetailNoTransactions": "Tài khoản này chưa có giao dịch nào.",
+  "reconcileTitle": "Đối soát số dư",
+  "reconcileCurrentBalance": "Số dư đang ghi nhận",
+  "reconcileTargetBalance": "Số dư thực tế (VND)",
+  "reconcileDeltaPreview": "Bút toán điều chỉnh: {delta}",
+  "@reconcileDeltaPreview": {
+    "placeholders": {
+      "delta": {
+        "type": "String"
+      }
+    }
+  },
+  "reconcileNoChange": "Số dư hiện tại đã khớp với số dư thực tế.",
+  "reconcileNoteHint": "Lý do (VD: Kiểm kê tiền mặt, lãi ngân hàng)",
+  "reconcileDefaultNote": "Đối soát số dư",
+  "reconcileSuccess": "Đã đối soát số dư",
+  "settingsTitle": "Cài đặt",
+  "settingsGeneralSection": "Chung",
+  "settingsLanguage": "Ngôn ngữ",
+  "settingsLanguageSystem": "Theo hệ thống",
+  "settingsLanguageEn": "English",
+  "settingsLanguageVi": "Tiếng Việt",
+  "settingsTheme": "Giao diện",
+  "settingsThemeSystem": "Theo hệ thống",
+  "settingsThemeLight": "Sáng",
+  "settingsThemeDark": "Tối",
+  "settingsMonthStartDay": "Ngày bắt đầu chu kỳ tháng",
+  "settingsMonthStartDaySubtitle": "Chu kỳ bắt đầu vào ngày {day} hàng tháng",
+  "@settingsMonthStartDaySubtitle": {
+    "placeholders": {
+      "day": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsLedgerSection": "Sổ cái & Danh mục",
+  "settingsManageCategories": "Quản lý danh mục",
+  "settingsManageCategoriesSubtitle": "Danh mục chính & danh mục con",
+  "settingsUpcomingSection": "Công cụ & Tích hợp",
+  "settingsImportExport": "Nhập Realbyte & Xuất Excel/CSV",
+  "settingsImportExportSubtitle": "Sẽ có ở Milestone 3",
+  "settingsNotificationParser": "Tự động đọc thông báo ngân hàng",
+  "settingsNotificationParserSubtitle": "Sẽ có ở Milestone 4 (Android)",
+  "settingsCloudBackup": "Sao lưu Google Drive mã hóa",
+  "settingsCloudBackupSubtitle": "Sẽ có ở Milestone 5",
+  "categoriesTitle": "Danh mục",
+  "categoriesAddMain": "Thêm danh mục chính",
+  "categoriesAddSub": "Thêm danh mục con",
+  "categoriesEdit": "Sửa danh mục",
+  "categoriesNameEn": "Tên (Tiếng Anh)",
+  "categoriesNameVi": "Tên (Tiếng Việt)",
+  "categoriesNameRequired": "Vui lòng nhập đầy đủ tên tiếng Anh và tiếng Việt.",
+  "categoriesParentLabel": "Danh mục cha: {name}",
+  "@categoriesParentLabel": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "categoriesEmpty": "Chưa có danh mục nào.",
+  "inboxTitle": "Hộp thư duyệt giao dịch",
+  "inboxPendingCount": "{count} bản nháp chờ duyệt",
+  "@inboxPendingCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "inboxPlaceholderBody": "Tự động đọc thông báo Android & Hộp thư duyệt sẽ được bật ở Milestone 4.",
+  "statsPlaceholderBody": "Biểu đồ tròn theo danh mục & biểu đồ dòng tiền 6/12 tháng sẽ được xây dựng ở Milestone 2.",
+  "budgetsPlaceholderBody": "Ngân sách tổng & theo danh mục (gộp danh mục con) sẽ được xây dựng ở Milestone 2.",
+  "quickAddTooltip": "Thêm giao dịch"
 }

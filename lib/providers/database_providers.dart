@@ -1,0 +1,29 @@
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+
+import '../data/db/app_database.dart';
+import '../data/repositories/accounts_repository.dart';
+import '../data/repositories/categories_repository.dart';
+import '../data/repositories/transactions_repository.dart';
+import '../data/services/receipt_storage_service.dart';
+
+final appDatabaseProvider = Provider<AppDatabase>((ref) {
+  final db = AppDatabase();
+  ref.onDispose(db.close);
+  return db;
+});
+
+final accountsRepositoryProvider = Provider<AccountsRepository>((ref) {
+  return AccountsRepository(ref.watch(appDatabaseProvider));
+});
+
+final categoriesRepositoryProvider = Provider<CategoriesRepository>((ref) {
+  return CategoriesRepository(ref.watch(appDatabaseProvider));
+});
+
+final transactionsRepositoryProvider = Provider<TransactionsRepository>((ref) {
+  return TransactionsRepository(ref.watch(appDatabaseProvider));
+});
+
+final receiptStorageServiceProvider = Provider<ReceiptStorageService>((ref) {
+  return ReceiptStorageService();
+});

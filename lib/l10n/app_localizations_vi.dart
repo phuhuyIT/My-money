@@ -23,4 +23,449 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get navBudgets => 'Ngân sách';
+
+  @override
+  String get actionSave => 'Lưu';
+
+  @override
+  String get actionCancel => 'Hủy';
+
+  @override
+  String get actionDelete => 'Xóa';
+
+  @override
+  String get actionEdit => 'Sửa';
+
+  @override
+  String get actionAdd => 'Thêm';
+
+  @override
+  String get actionClose => 'Đóng';
+
+  @override
+  String get actionClear => 'Xóa hết';
+
+  @override
+  String get actionReset => 'Đặt lại';
+
+  @override
+  String get actionArchive => 'Lưu trữ';
+
+  @override
+  String get actionRestore => 'Khôi phục';
+
+  @override
+  String get actionConfirm => 'Xác nhận';
+
+  @override
+  String get commonAll => 'Tất cả';
+
+  @override
+  String get commonToday => 'Hôm nay';
+
+  @override
+  String get commonUnknown => 'Không rõ';
+
+  @override
+  String get commonNotes => 'Ghi chú';
+
+  @override
+  String get commonDate => 'Ngày';
+
+  @override
+  String get commonTime => 'Giờ';
+
+  @override
+  String get commonAmount => 'Số tiền';
+
+  @override
+  String commonErrorGeneric(String error) {
+    return 'Đã xảy ra lỗi: $error';
+  }
+
+  @override
+  String get txTypeExpense => 'Chi tiêu';
+
+  @override
+  String get txTypeIncome => 'Thu nhập';
+
+  @override
+  String get txTypeTransfer => 'Chuyển khoản';
+
+  @override
+  String get txTypeAdjustment => 'Điều chỉnh số dư';
+
+  @override
+  String get txSummaryIncome => 'Thu nhập';
+
+  @override
+  String get txSummaryExpense => 'Chi tiêu';
+
+  @override
+  String get txSummaryNet => 'Chênh lệch';
+
+  @override
+  String get txViewDaily => 'Danh sách';
+
+  @override
+  String get txViewCalendar => 'Lịch';
+
+  @override
+  String get txSearchHint => 'Tìm ghi chú, danh mục, tài khoản...';
+
+  @override
+  String get txFilterAccount => 'Tài khoản';
+
+  @override
+  String get txFilterCategory => 'Danh mục';
+
+  @override
+  String get txFilterAllAccounts => 'Tất cả tài khoản';
+
+  @override
+  String get txFilterAllCategories => 'Tất cả danh mục';
+
+  @override
+  String get txEmptyTitle => 'Chưa có giao dịch trong kỳ này';
+
+  @override
+  String get txEmptySubtitle =>
+      'Nhấn + để ghi chép chi tiêu, thu nhập hoặc chuyển khoản.';
+
+  @override
+  String get txDayEmpty => 'Không có giao dịch trong ngày này';
+
+  @override
+  String get txCyclePrevious => 'Kỳ trước';
+
+  @override
+  String get txCycleNext => 'Kỳ sau';
+
+  @override
+  String get txCycleJumpCurrent => 'Về kỳ hiện tại';
+
+  @override
+  String get txDeleteConfirmTitle => 'Xóa giao dịch?';
+
+  @override
+  String get txDeleteConfirmBody =>
+      'Giao dịch sẽ bị xóa vĩnh viễn và số dư tài khoản sẽ được tính lại.';
+
+  @override
+  String get fastEntryNewTitle => 'Giao dịch mới';
+
+  @override
+  String get fastEntryEditTitle => 'Sửa giao dịch';
+
+  @override
+  String get fastEntryAccount => 'Tài khoản';
+
+  @override
+  String get fastEntryFromAccount => 'Từ tài khoản';
+
+  @override
+  String get fastEntryToAccount => 'Đến tài khoản';
+
+  @override
+  String get fastEntryCategory => 'Danh mục';
+
+  @override
+  String get fastEntrySelectCategory => 'Chọn danh mục';
+
+  @override
+  String get fastEntryNoteHint => 'Thêm ghi chú (tùy chọn)';
+
+  @override
+  String get fastEntryReceipt => 'Hóa đơn';
+
+  @override
+  String get fastEntryAttachReceipt => 'Đính kèm ảnh';
+
+  @override
+  String get fastEntryCamera => 'Chụp ảnh';
+
+  @override
+  String get fastEntryGallery => 'Chọn từ thư viện';
+
+  @override
+  String get fastEntryRemoveReceipt => 'Gỡ bỏ';
+
+  @override
+  String get fastEntryViewReceipt => 'Xem ảnh hóa đơn';
+
+  @override
+  String get fastEntryReceiptLoadError => 'Không thể hiển thị ảnh hóa đơn.';
+
+  @override
+  String get fastEntryValidationAmount => 'Vui lòng nhập số tiền lớn hơn 0.';
+
+  @override
+  String get fastEntryValidationAccounts => 'Vui lòng chọn tài khoản.';
+
+  @override
+  String get fastEntryValidationTransferSame =>
+      'Tài khoản nguồn và đích phải khác nhau.';
+
+  @override
+  String get fastEntryValidationCategory => 'Vui lòng chọn danh mục.';
+
+  @override
+  String get fastEntryAdjustmentReadonlyNotice =>
+      'Không thể đổi giao dịch điều chỉnh sang loại khác. Bạn có thể xóa hoặc đối soát lại số dư.';
+
+  @override
+  String get fastEntrySaved => 'Đã lưu giao dịch';
+
+  @override
+  String get fastEntryDeleted => 'Đã xóa giao dịch';
+
+  @override
+  String get categoryPickerTitle => 'Chọn danh mục';
+
+  @override
+  String categoryUseParent(String name) {
+    return 'Dùng trực tiếp \"$name\"';
+  }
+
+  @override
+  String get accountsNetWorth => 'Tổng tài sản ròng';
+
+  @override
+  String get accountsAssets => 'Tài sản';
+
+  @override
+  String get accountsLiabilities => 'Nợ';
+
+  @override
+  String get accountsQuickTransfer => 'Chuyển khoản nhanh';
+
+  @override
+  String get accountsAddAccount => 'Thêm tài khoản';
+
+  @override
+  String get accountsEditAccount => 'Sửa tài khoản';
+
+  @override
+  String get accountsGroupCash => 'Tiền mặt';
+
+  @override
+  String get accountsGroupBank => 'Ngân hàng';
+
+  @override
+  String get accountsGroupEwallet => 'Ví điện tử';
+
+  @override
+  String get accountsGroupSavings => 'Tiết kiệm';
+
+  @override
+  String accountsArchivedSection(int count) {
+    return 'Tài khoản đã lưu trữ ($count)';
+  }
+
+  @override
+  String get accountsEmpty =>
+      'Chưa có tài khoản hoạt động. Hãy thêm tài khoản mới.';
+
+  @override
+  String get accountFormName => 'Tên tài khoản';
+
+  @override
+  String get accountFormNameHint => 'VD: Vietcombank, MoMo, Ví tiền mặt';
+
+  @override
+  String get accountFormNameRequired => 'Vui lòng nhập tên tài khoản.';
+
+  @override
+  String get accountFormGroup => 'Nhóm tài khoản';
+
+  @override
+  String get accountFormInitialBalance => 'Số dư ban đầu (VND)';
+
+  @override
+  String get accountFormInitialBalanceInvalid =>
+      'Vui lòng nhập số tiền VND nguyên hợp lệ.';
+
+  @override
+  String get accountFormIncludeNetWorth => 'Tính vào tổng tài sản ròng';
+
+  @override
+  String get accountFormIncludeNetWorthSubtitle =>
+      'Bao gồm tài khoản này trong tổng Net Worth';
+
+  @override
+  String get accountFormColor => 'Màu sắc';
+
+  @override
+  String get accountFormIcon => 'Biểu tượng';
+
+  @override
+  String get accountDetailNotFound => 'Không tìm thấy tài khoản';
+
+  @override
+  String get accountDetailInitialBalance => 'Số dư ban đầu';
+
+  @override
+  String get accountDetailCurrentBalance => 'Số dư hiện tại';
+
+  @override
+  String get accountDetailExcludedNetWorth => 'Không tính vào tài sản ròng';
+
+  @override
+  String get accountDetailReconcile => 'Đối soát số dư';
+
+  @override
+  String get accountDetailTransactions => 'Sổ cái tài khoản';
+
+  @override
+  String get accountDetailNoTransactions =>
+      'Tài khoản này chưa có giao dịch nào.';
+
+  @override
+  String get reconcileTitle => 'Đối soát số dư';
+
+  @override
+  String get reconcileCurrentBalance => 'Số dư đang ghi nhận';
+
+  @override
+  String get reconcileTargetBalance => 'Số dư thực tế (VND)';
+
+  @override
+  String reconcileDeltaPreview(String delta) {
+    return 'Bút toán điều chỉnh: $delta';
+  }
+
+  @override
+  String get reconcileNoChange => 'Số dư hiện tại đã khớp với số dư thực tế.';
+
+  @override
+  String get reconcileNoteHint => 'Lý do (VD: Kiểm kê tiền mặt, lãi ngân hàng)';
+
+  @override
+  String get reconcileDefaultNote => 'Đối soát số dư';
+
+  @override
+  String get reconcileSuccess => 'Đã đối soát số dư';
+
+  @override
+  String get settingsTitle => 'Cài đặt';
+
+  @override
+  String get settingsGeneralSection => 'Chung';
+
+  @override
+  String get settingsLanguage => 'Ngôn ngữ';
+
+  @override
+  String get settingsLanguageSystem => 'Theo hệ thống';
+
+  @override
+  String get settingsLanguageEn => 'English';
+
+  @override
+  String get settingsLanguageVi => 'Tiếng Việt';
+
+  @override
+  String get settingsTheme => 'Giao diện';
+
+  @override
+  String get settingsThemeSystem => 'Theo hệ thống';
+
+  @override
+  String get settingsThemeLight => 'Sáng';
+
+  @override
+  String get settingsThemeDark => 'Tối';
+
+  @override
+  String get settingsMonthStartDay => 'Ngày bắt đầu chu kỳ tháng';
+
+  @override
+  String settingsMonthStartDaySubtitle(int day) {
+    return 'Chu kỳ bắt đầu vào ngày $day hàng tháng';
+  }
+
+  @override
+  String get settingsLedgerSection => 'Sổ cái & Danh mục';
+
+  @override
+  String get settingsManageCategories => 'Quản lý danh mục';
+
+  @override
+  String get settingsManageCategoriesSubtitle =>
+      'Danh mục chính & danh mục con';
+
+  @override
+  String get settingsUpcomingSection => 'Công cụ & Tích hợp';
+
+  @override
+  String get settingsImportExport => 'Nhập Realbyte & Xuất Excel/CSV';
+
+  @override
+  String get settingsImportExportSubtitle => 'Sẽ có ở Milestone 3';
+
+  @override
+  String get settingsNotificationParser => 'Tự động đọc thông báo ngân hàng';
+
+  @override
+  String get settingsNotificationParserSubtitle =>
+      'Sẽ có ở Milestone 4 (Android)';
+
+  @override
+  String get settingsCloudBackup => 'Sao lưu Google Drive mã hóa';
+
+  @override
+  String get settingsCloudBackupSubtitle => 'Sẽ có ở Milestone 5';
+
+  @override
+  String get categoriesTitle => 'Danh mục';
+
+  @override
+  String get categoriesAddMain => 'Thêm danh mục chính';
+
+  @override
+  String get categoriesAddSub => 'Thêm danh mục con';
+
+  @override
+  String get categoriesEdit => 'Sửa danh mục';
+
+  @override
+  String get categoriesNameEn => 'Tên (Tiếng Anh)';
+
+  @override
+  String get categoriesNameVi => 'Tên (Tiếng Việt)';
+
+  @override
+  String get categoriesNameRequired =>
+      'Vui lòng nhập đầy đủ tên tiếng Anh và tiếng Việt.';
+
+  @override
+  String categoriesParentLabel(String name) {
+    return 'Danh mục cha: $name';
+  }
+
+  @override
+  String get categoriesEmpty => 'Chưa có danh mục nào.';
+
+  @override
+  String get inboxTitle => 'Hộp thư duyệt giao dịch';
+
+  @override
+  String inboxPendingCount(int count) {
+    return '$count bản nháp chờ duyệt';
+  }
+
+  @override
+  String get inboxPlaceholderBody =>
+      'Tự động đọc thông báo Android & Hộp thư duyệt sẽ được bật ở Milestone 4.';
+
+  @override
+  String get statsPlaceholderBody =>
+      'Biểu đồ tròn theo danh mục & biểu đồ dòng tiền 6/12 tháng sẽ được xây dựng ở Milestone 2.';
+
+  @override
+  String get budgetsPlaceholderBody =>
+      'Ngân sách tổng & theo danh mục (gộp danh mục con) sẽ được xây dựng ở Milestone 2.';
+
+  @override
+  String get quickAddTooltip => 'Thêm giao dịch';
 }

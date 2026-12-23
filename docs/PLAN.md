@@ -15,14 +15,14 @@ Check off `[x]` as each task and its verification pass.
 ---
 
 ## Milestone 1 — Double-Entry Ledger, Accounts, Fast Entry & Transactions
-- [ ] Implement Drift schema & codegen (`lib/data/db/app_database.dart` + `app_database.g.dart`) for `Accounts`, `Categories`, `Transactions`, `Budgets`, `ParserRules`, `NotificationDrafts`
-- [ ] Implement idempotent starter seeding (`DefaultSeedData`) and `AppDatabase.forTesting(...)`
-- [ ] Implement repositories & Riverpod providers (account balances, net worth, cycle transactions, category tree, settings: `locale`, `themeMode`, `monthStartDay`)
-- [ ] Implement `GoRouter` shell (`lib/core/router/app_router.dart`, `lib/app.dart`) with 4 tabs + center `+` FAB + Review Inbox badge + Settings + deep-link `/quick-add`
-- [ ] Build Fast Entry Bottom Sheet (`lib/features/transactions/presentation/fast_entry_sheet.dart`) with `Expense | Income | Transfer`, calculator keypad with `000`, 2-level category picker, receipt compression + zoom viewer
-- [ ] Build Transactions Tab (`lib/features/transactions/presentation/transactions_screen.dart`) with Daily List, Calendar View (`table_calendar`), cycle switcher, and search/filter
-- [ ] Build Accounts Tab (`lib/features/accounts/presentation/accounts_screen.dart`) with Net Worth card, grouped accounts, Quick Transfer, Account Detail ledger, and Reconcile Balance adjustment
-- [ ] Write & pass unit tests: `test/core/calculator_engine_test.dart`, `test/core/cycle_date_utils_test.dart`, `test/data/double_entry_ledger_test.dart`
+- [x] Implement Drift schema & codegen (`lib/data/db/app_database.dart` + `app_database.g.dart`) for `Accounts`, `Categories`, `Transactions`, `Budgets`, `ParserRules`, `NotificationDrafts`
+- [x] Implement idempotent starter seeding (`DefaultSeedData`) and `AppDatabase.forTesting(...)`
+- [x] Implement repositories & Riverpod providers (account balances, net worth, cycle transactions, category tree, settings: `locale`, `themeMode`, `monthStartDay`)
+- [x] Implement `GoRouter` shell (`lib/core/router/app_router.dart`, `lib/app.dart`) with 4 tabs + center `+` FAB + Review Inbox badge + Settings + deep-link `/quick-add`
+- [x] Build Fast Entry Bottom Sheet (`lib/features/transactions/presentation/fast_entry_sheet.dart`) with `Expense | Income | Transfer`, calculator keypad with `000`, 2-level category picker, receipt compression + zoom viewer
+- [x] Build Transactions Tab (`lib/features/transactions/presentation/transactions_screen.dart`) with Daily List, Calendar View (`table_calendar`), cycle switcher, and search/filter
+- [x] Build Accounts Tab (`lib/features/accounts/presentation/accounts_screen.dart`) with Net Worth card, grouped accounts, Quick Transfer, Account Detail ledger, and Reconcile Balance adjustment
+- [x] Write & pass unit tests: `test/core/calculator_engine_test.dart`, `test/core/cycle_date_utils_test.dart`, `test/data/double_entry_ledger_test.dart`
 
 ---
 

@@ -23,4 +23,449 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get navBudgets => 'Budgets';
+
+  @override
+  String get actionSave => 'Save';
+
+  @override
+  String get actionCancel => 'Cancel';
+
+  @override
+  String get actionDelete => 'Delete';
+
+  @override
+  String get actionEdit => 'Edit';
+
+  @override
+  String get actionAdd => 'Add';
+
+  @override
+  String get actionClose => 'Close';
+
+  @override
+  String get actionClear => 'Clear';
+
+  @override
+  String get actionReset => 'Reset';
+
+  @override
+  String get actionArchive => 'Archive';
+
+  @override
+  String get actionRestore => 'Restore';
+
+  @override
+  String get actionConfirm => 'Confirm';
+
+  @override
+  String get commonAll => 'All';
+
+  @override
+  String get commonToday => 'Today';
+
+  @override
+  String get commonUnknown => 'Unknown';
+
+  @override
+  String get commonNotes => 'Note';
+
+  @override
+  String get commonDate => 'Date';
+
+  @override
+  String get commonTime => 'Time';
+
+  @override
+  String get commonAmount => 'Amount';
+
+  @override
+  String commonErrorGeneric(String error) {
+    return 'Something went wrong: $error';
+  }
+
+  @override
+  String get txTypeExpense => 'Expense';
+
+  @override
+  String get txTypeIncome => 'Income';
+
+  @override
+  String get txTypeTransfer => 'Transfer';
+
+  @override
+  String get txTypeAdjustment => 'Balance Adjustment';
+
+  @override
+  String get txSummaryIncome => 'Income';
+
+  @override
+  String get txSummaryExpense => 'Expense';
+
+  @override
+  String get txSummaryNet => 'Net';
+
+  @override
+  String get txViewDaily => 'Daily';
+
+  @override
+  String get txViewCalendar => 'Calendar';
+
+  @override
+  String get txSearchHint => 'Search notes, categories, accounts...';
+
+  @override
+  String get txFilterAccount => 'Account';
+
+  @override
+  String get txFilterCategory => 'Category';
+
+  @override
+  String get txFilterAllAccounts => 'All accounts';
+
+  @override
+  String get txFilterAllCategories => 'All categories';
+
+  @override
+  String get txEmptyTitle => 'No transactions in this cycle';
+
+  @override
+  String get txEmptySubtitle =>
+      'Tap + to record an expense, income, or transfer.';
+
+  @override
+  String get txDayEmpty => 'No transactions on this day';
+
+  @override
+  String get txCyclePrevious => 'Previous cycle';
+
+  @override
+  String get txCycleNext => 'Next cycle';
+
+  @override
+  String get txCycleJumpCurrent => 'Jump to current cycle';
+
+  @override
+  String get txDeleteConfirmTitle => 'Delete transaction?';
+
+  @override
+  String get txDeleteConfirmBody =>
+      'This will permanently remove the transaction and recalculate account balances.';
+
+  @override
+  String get fastEntryNewTitle => 'New Transaction';
+
+  @override
+  String get fastEntryEditTitle => 'Edit Transaction';
+
+  @override
+  String get fastEntryAccount => 'Account';
+
+  @override
+  String get fastEntryFromAccount => 'From Account';
+
+  @override
+  String get fastEntryToAccount => 'To Account';
+
+  @override
+  String get fastEntryCategory => 'Category';
+
+  @override
+  String get fastEntrySelectCategory => 'Select category';
+
+  @override
+  String get fastEntryNoteHint => 'Add a note (optional)';
+
+  @override
+  String get fastEntryReceipt => 'Receipt';
+
+  @override
+  String get fastEntryAttachReceipt => 'Attach photo';
+
+  @override
+  String get fastEntryCamera => 'Take photo';
+
+  @override
+  String get fastEntryGallery => 'Choose from gallery';
+
+  @override
+  String get fastEntryRemoveReceipt => 'Remove';
+
+  @override
+  String get fastEntryViewReceipt => 'View receipt';
+
+  @override
+  String get fastEntryReceiptLoadError => 'Unable to display receipt image.';
+
+  @override
+  String get fastEntryValidationAmount =>
+      'Please enter an amount greater than 0.';
+
+  @override
+  String get fastEntryValidationAccounts => 'Please select an account.';
+
+  @override
+  String get fastEntryValidationTransferSame =>
+      'Source and destination accounts must be different.';
+
+  @override
+  String get fastEntryValidationCategory => 'Please select a category.';
+
+  @override
+  String get fastEntryAdjustmentReadonlyNotice =>
+      'Balance adjustments cannot be converted to other types. You can delete this adjustment or create a new reconciliation.';
+
+  @override
+  String get fastEntrySaved => 'Transaction saved';
+
+  @override
+  String get fastEntryDeleted => 'Transaction deleted';
+
+  @override
+  String get categoryPickerTitle => 'Choose Category';
+
+  @override
+  String categoryUseParent(String name) {
+    return 'Use \"$name\" directly';
+  }
+
+  @override
+  String get accountsNetWorth => 'Net Worth';
+
+  @override
+  String get accountsAssets => 'Assets';
+
+  @override
+  String get accountsLiabilities => 'Liabilities';
+
+  @override
+  String get accountsQuickTransfer => 'Quick Transfer';
+
+  @override
+  String get accountsAddAccount => 'Add Account';
+
+  @override
+  String get accountsEditAccount => 'Edit Account';
+
+  @override
+  String get accountsGroupCash => 'Cash';
+
+  @override
+  String get accountsGroupBank => 'Bank';
+
+  @override
+  String get accountsGroupEwallet => 'E-Wallet';
+
+  @override
+  String get accountsGroupSavings => 'Savings';
+
+  @override
+  String accountsArchivedSection(int count) {
+    return 'Archived Accounts ($count)';
+  }
+
+  @override
+  String get accountsEmpty => 'No active accounts yet. Add one to get started.';
+
+  @override
+  String get accountFormName => 'Account Name';
+
+  @override
+  String get accountFormNameHint => 'e.g. Vietcombank, MoMo, Cash Wallet';
+
+  @override
+  String get accountFormNameRequired => 'Account name is required.';
+
+  @override
+  String get accountFormGroup => 'Account Group';
+
+  @override
+  String get accountFormInitialBalance => 'Initial Balance (VND)';
+
+  @override
+  String get accountFormInitialBalanceInvalid =>
+      'Enter a valid whole VND amount.';
+
+  @override
+  String get accountFormIncludeNetWorth => 'Include in Net Worth';
+
+  @override
+  String get accountFormIncludeNetWorthSubtitle =>
+      'Count this account toward total Net Worth';
+
+  @override
+  String get accountFormColor => 'Color';
+
+  @override
+  String get accountFormIcon => 'Icon';
+
+  @override
+  String get accountDetailNotFound => 'Account not found';
+
+  @override
+  String get accountDetailInitialBalance => 'Initial Balance';
+
+  @override
+  String get accountDetailCurrentBalance => 'Current Balance';
+
+  @override
+  String get accountDetailExcludedNetWorth => 'Excluded from Net Worth';
+
+  @override
+  String get accountDetailReconcile => 'Reconcile Balance';
+
+  @override
+  String get accountDetailTransactions => 'Account Ledger';
+
+  @override
+  String get accountDetailNoTransactions =>
+      'No transactions for this account yet.';
+
+  @override
+  String get reconcileTitle => 'Reconcile Balance';
+
+  @override
+  String get reconcileCurrentBalance => 'Current recorded balance';
+
+  @override
+  String get reconcileTargetBalance => 'Actual balance (VND)';
+
+  @override
+  String reconcileDeltaPreview(String delta) {
+    return 'Adjustment entry: $delta';
+  }
+
+  @override
+  String get reconcileNoChange => 'Balance already matches actual amount.';
+
+  @override
+  String get reconcileNoteHint => 'Reason (e.g. Cash count, bank interest)';
+
+  @override
+  String get reconcileDefaultNote => 'Balance reconciliation';
+
+  @override
+  String get reconcileSuccess => 'Balance reconciled';
+
+  @override
+  String get settingsTitle => 'Settings';
+
+  @override
+  String get settingsGeneralSection => 'General';
+
+  @override
+  String get settingsLanguage => 'Language';
+
+  @override
+  String get settingsLanguageSystem => 'System default';
+
+  @override
+  String get settingsLanguageEn => 'English';
+
+  @override
+  String get settingsLanguageVi => 'Tiếng Việt';
+
+  @override
+  String get settingsTheme => 'Appearance';
+
+  @override
+  String get settingsThemeSystem => 'System';
+
+  @override
+  String get settingsThemeLight => 'Light';
+
+  @override
+  String get settingsThemeDark => 'Dark';
+
+  @override
+  String get settingsMonthStartDay => 'Month Start Day';
+
+  @override
+  String settingsMonthStartDaySubtitle(int day) {
+    return 'Cycle starts on day $day of each month';
+  }
+
+  @override
+  String get settingsLedgerSection => 'Ledger & Categories';
+
+  @override
+  String get settingsManageCategories => 'Manage Categories';
+
+  @override
+  String get settingsManageCategoriesSubtitle =>
+      'Main categories & subcategories';
+
+  @override
+  String get settingsUpcomingSection => 'Tools & Integrations';
+
+  @override
+  String get settingsImportExport => 'Realbyte Import & Export';
+
+  @override
+  String get settingsImportExportSubtitle => 'Coming in Milestone 3';
+
+  @override
+  String get settingsNotificationParser => 'Notification Auto-Capture';
+
+  @override
+  String get settingsNotificationParserSubtitle =>
+      'Coming in Milestone 4 (Android)';
+
+  @override
+  String get settingsCloudBackup => 'Encrypted Google Drive Backup';
+
+  @override
+  String get settingsCloudBackupSubtitle => 'Coming in Milestone 5';
+
+  @override
+  String get categoriesTitle => 'Categories';
+
+  @override
+  String get categoriesAddMain => 'Add Main Category';
+
+  @override
+  String get categoriesAddSub => 'Add Subcategory';
+
+  @override
+  String get categoriesEdit => 'Edit Category';
+
+  @override
+  String get categoriesNameEn => 'Name (English)';
+
+  @override
+  String get categoriesNameVi => 'Name (Vietnamese)';
+
+  @override
+  String get categoriesNameRequired =>
+      'Both English and Vietnamese names are required.';
+
+  @override
+  String categoriesParentLabel(String name) {
+    return 'Parent: $name';
+  }
+
+  @override
+  String get categoriesEmpty => 'No categories found.';
+
+  @override
+  String get inboxTitle => 'Review Inbox';
+
+  @override
+  String inboxPendingCount(int count) {
+    return '$count pending drafts';
+  }
+
+  @override
+  String get inboxPlaceholderBody =>
+      'Android Notification Auto-Capture & Review Inbox will be enabled in Milestone 4.';
+
+  @override
+  String get statsPlaceholderBody =>
+      'Interactive spending donut chart & 6/12-month cash flow bars will be built in Milestone 2.';
+
+  @override
+  String get budgetsPlaceholderBody =>
+      'Overall & category monthly budgets with subcategory rollups will be built in Milestone 2.';
+
+  @override
+  String get quickAddTooltip => 'Add transaction';
 }

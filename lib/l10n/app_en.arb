@@ -4,5 +4,193 @@
   "navTransactions": "Transactions",
   "navStats": "Stats",
   "navAccounts": "Accounts",
-  "navBudgets": "Budgets"
+  "navBudgets": "Budgets",
+  "actionSave": "Save",
+  "actionCancel": "Cancel",
+  "actionDelete": "Delete",
+  "actionEdit": "Edit",
+  "actionAdd": "Add",
+  "actionClose": "Close",
+  "actionClear": "Clear",
+  "actionReset": "Reset",
+  "actionArchive": "Archive",
+  "actionRestore": "Restore",
+  "actionConfirm": "Confirm",
+  "commonAll": "All",
+  "commonToday": "Today",
+  "commonUnknown": "Unknown",
+  "commonNotes": "Note",
+  "commonDate": "Date",
+  "commonTime": "Time",
+  "commonAmount": "Amount",
+  "commonErrorGeneric": "Something went wrong: {error}",
+  "@commonErrorGeneric": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "txTypeExpense": "Expense",
+  "txTypeIncome": "Income",
+  "txTypeTransfer": "Transfer",
+  "txTypeAdjustment": "Balance Adjustment",
+  "txSummaryIncome": "Income",
+  "txSummaryExpense": "Expense",
+  "txSummaryNet": "Net",
+  "txViewDaily": "Daily",
+  "txViewCalendar": "Calendar",
+  "txSearchHint": "Search notes, categories, accounts...",
+  "txFilterAccount": "Account",
+  "txFilterCategory": "Category",
+  "txFilterAllAccounts": "All accounts",
+  "txFilterAllCategories": "All categories",
+  "txEmptyTitle": "No transactions in this cycle",
+  "txEmptySubtitle": "Tap + to record an expense, income, or transfer.",
+  "txDayEmpty": "No transactions on this day",
+  "txCyclePrevious": "Previous cycle",
+  "txCycleNext": "Next cycle",
+  "txCycleJumpCurrent": "Jump to current cycle",
+  "txDeleteConfirmTitle": "Delete transaction?",
+  "txDeleteConfirmBody": "This will permanently remove the transaction and recalculate account balances.",
+  "fastEntryNewTitle": "New Transaction",
+  "fastEntryEditTitle": "Edit Transaction",
+  "fastEntryAccount": "Account",
+  "fastEntryFromAccount": "From Account",
+  "fastEntryToAccount": "To Account",
+  "fastEntryCategory": "Category",
+  "fastEntrySelectCategory": "Select category",
+  "fastEntryNoteHint": "Add a note (optional)",
+  "fastEntryReceipt": "Receipt",
+  "fastEntryAttachReceipt": "Attach photo",
+  "fastEntryCamera": "Take photo",
+  "fastEntryGallery": "Choose from gallery",
+  "fastEntryRemoveReceipt": "Remove",
+  "fastEntryViewReceipt": "View receipt",
+  "fastEntryReceiptLoadError": "Unable to display receipt image.",
+  "fastEntryValidationAmount": "Please enter an amount greater than 0.",
+  "fastEntryValidationAccounts": "Please select an account.",
+  "fastEntryValidationTransferSame": "Source and destination accounts must be different.",
+  "fastEntryValidationCategory": "Please select a category.",
+  "fastEntryAdjustmentReadonlyNotice": "Balance adjustments cannot be converted to other types. You can delete this adjustment or create a new reconciliation.",
+  "fastEntrySaved": "Transaction saved",
+  "fastEntryDeleted": "Transaction deleted",
+  "categoryPickerTitle": "Choose Category",
+  "categoryUseParent": "Use \"{name}\" directly",
+  "@categoryUseParent": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "accountsNetWorth": "Net Worth",
+  "accountsAssets": "Assets",
+  "accountsLiabilities": "Liabilities",
+  "accountsQuickTransfer": "Quick Transfer",
+  "accountsAddAccount": "Add Account",
+  "accountsEditAccount": "Edit Account",
+  "accountsGroupCash": "Cash",
+  "accountsGroupBank": "Bank",
+  "accountsGroupEwallet": "E-Wallet",
+  "accountsGroupSavings": "Savings",
+  "accountsArchivedSection": "Archived Accounts ({count})",
+  "@accountsArchivedSection": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "accountsEmpty": "No active accounts yet. Add one to get started.",
+  "accountFormName": "Account Name",
+  "accountFormNameHint": "e.g. Vietcombank, MoMo, Cash Wallet",
+  "accountFormNameRequired": "Account name is required.",
+  "accountFormGroup": "Account Group",
+  "accountFormInitialBalance": "Initial Balance (VND)",
+  "accountFormInitialBalanceInvalid": "Enter a valid whole VND amount.",
+  "accountFormIncludeNetWorth": "Include in Net Worth",
+  "accountFormIncludeNetWorthSubtitle": "Count this account toward total Net Worth",
+  "accountFormColor": "Color",
+  "accountFormIcon": "Icon",
+  "accountDetailNotFound": "Account not found",
+  "accountDetailInitialBalance": "Initial Balance",
+  "accountDetailCurrentBalance": "Current Balance",
+  "accountDetailExcludedNetWorth": "Excluded from Net Worth",
+  "accountDetailReconcile": "Reconcile Balance",
+  "accountDetailTransactions": "Account Ledger",
+  "accountDetailNoTransactions": "No transactions for this account yet.",
+  "reconcileTitle": "Reconcile Balance",
+  "reconcileCurrentBalance": "Current recorded balance",
+  "reconcileTargetBalance": "Actual balance (VND)",
+  "reconcileDeltaPreview": "Adjustment entry: {delta}",
+  "@reconcileDeltaPreview": {
+    "placeholders": {
+      "delta": {
+        "type": "String"
+      }
+    }
+  },
+  "reconcileNoChange": "Balance already matches actual amount.",
+  "reconcileNoteHint": "Reason (e.g. Cash count, bank interest)",
+  "reconcileDefaultNote": "Balance reconciliation",
+  "reconcileSuccess": "Balance reconciled",
+  "settingsTitle": "Settings",
+  "settingsGeneralSection": "General",
+  "settingsLanguage": "Language",
+  "settingsLanguageSystem": "System default",
+  "settingsLanguageEn": "English",
+  "settingsLanguageVi": "Tiếng Việt",
+  "settingsTheme": "Appearance",
+  "settingsThemeSystem": "System",
+  "settingsThemeLight": "Light",
+  "settingsThemeDark": "Dark",
+  "settingsMonthStartDay": "Month Start Day",
+  "settingsMonthStartDaySubtitle": "Cycle starts on day {day} of each month",
+  "@settingsMonthStartDaySubtitle": {
+    "placeholders": {
+      "day": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsLedgerSection": "Ledger & Categories",
+  "settingsManageCategories": "Manage Categories",
+  "settingsManageCategoriesSubtitle": "Main categories & subcategories",
+  "settingsUpcomingSection": "Tools & Integrations",
+  "settingsImportExport": "Realbyte Import & Export",
+  "settingsImportExportSubtitle": "Coming in Milestone 3",
+  "settingsNotificationParser": "Notification Auto-Capture",
+  "settingsNotificationParserSubtitle": "Coming in Milestone 4 (Android)",
+  "settingsCloudBackup": "Encrypted Google Drive Backup",
+  "settingsCloudBackupSubtitle": "Coming in Milestone 5",
+  "categoriesTitle": "Categories",
+  "categoriesAddMain": "Add Main Category",
+  "categoriesAddSub": "Add Subcategory",
+  "categoriesEdit": "Edit Category",
+  "categoriesNameEn": "Name (English)",
+  "categoriesNameVi": "Name (Vietnamese)",
+  "categoriesNameRequired": "Both English and Vietnamese names are required.",
+  "categoriesParentLabel": "Parent: {name}",
+  "@categoriesParentLabel": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "categoriesEmpty": "No categories found.",
+  "inboxTitle": "Review Inbox",
+  "inboxPendingCount": "{count} pending drafts",
+  "@inboxPendingCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "inboxPlaceholderBody": "Android Notification Auto-Capture & Review Inbox will be enabled in Milestone 4.",
+  "statsPlaceholderBody": "Interactive spending donut chart & 6/12-month cash flow bars will be built in Milestone 2.",
+  "budgetsPlaceholderBody": "Overall & category monthly budgets with subcategory rollups will be built in Milestone 2.",
+  "quickAddTooltip": "Add transaction"
 }
