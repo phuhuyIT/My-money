@@ -457,19 +457,13 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
-  String get inboxPlaceholderBody =>
-      'Android Notification Auto-Capture & Review Inbox will be enabled in Milestone 4.';
-
-  @override
-  String get statsPlaceholderBody =>
-      'Interactive spending donut chart & 6/12-month cash flow bars will be built in Milestone 2.';
-
-  @override
-  String get budgetsPlaceholderBody =>
-      'Overall & category monthly budgets with subcategory rollups will be built in Milestone 2.';
-
-  @override
   String get quickAddTooltip => 'Add transaction';
+
+  @override
+  String get fastEntryShowKeypad => 'Keypad';
+
+  @override
+  String get fastEntrySwapAccounts => 'Swap accounts';
 
   @override
   String get statsPeriodCycle => 'Cycle';

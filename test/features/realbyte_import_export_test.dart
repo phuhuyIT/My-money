@@ -1,6 +1,7 @@
 import 'dart:convert';
 import 'dart:typed_data';
 
+import 'package:drift/drift.dart' show driftRuntimeOptions;
 import 'package:drift/native.dart';
 import 'package:excel/excel.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -17,6 +18,10 @@ import '../helpers/test_sqlite.dart';
 
 void main() {
   ensureTestSqliteLoaded();
+
+  setUpAll(() {
+    driftRuntimeOptions.dontWarnAboutMultipleDatabases = true;
+  });
 
   late AppDatabase db;
   late AccountsRepository accountsRepo;

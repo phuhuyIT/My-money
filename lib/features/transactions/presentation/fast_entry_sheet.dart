@@ -449,7 +449,7 @@ class _FastEntrySheetState extends ConsumerState<FastEntrySheet> {
                       setState(() => _showKeypad = true);
                     },
                     icon: const Icon(Icons.calculate_outlined),
-                    label: const Text('123'),
+                    label: Text(l10n.fastEntryShowKeypad),
                   ),
                   const SizedBox(width: 12),
                   Expanded(
@@ -526,6 +526,7 @@ class _FastEntrySheetState extends ConsumerState<FastEntrySheet> {
           ),
         ),
         IconButton(
+          tooltip: l10n.fastEntrySwapAccounts,
           onPressed: () {
             setState(() {
               final tmp = _accountId;

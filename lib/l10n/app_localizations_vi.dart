@@ -457,19 +457,13 @@ class AppLocalizationsVi extends AppLocalizations {
   }
 
   @override
-  String get inboxPlaceholderBody =>
-      'Tự động đọc thông báo Android & Hộp thư duyệt sẽ được bật ở Milestone 4.';
-
-  @override
-  String get statsPlaceholderBody =>
-      'Biểu đồ tròn theo danh mục & biểu đồ dòng tiền 6/12 tháng sẽ được xây dựng ở Milestone 2.';
-
-  @override
-  String get budgetsPlaceholderBody =>
-      'Ngân sách tổng & theo danh mục (gộp danh mục con) sẽ được xây dựng ở Milestone 2.';
-
-  @override
   String get quickAddTooltip => 'Thêm giao dịch';
+
+  @override
+  String get fastEntryShowKeypad => 'Bàn phím';
+
+  @override
+  String get fastEntrySwapAccounts => 'Đổi tài khoản';
 
   @override
   String get statsPeriodCycle => 'Chu kỳ';

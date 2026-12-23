@@ -935,29 +935,23 @@ abstract class AppLocalizations {
   /// **'{count} pending drafts'**
   String inboxPendingCount(int count);
 
-  /// No description provided for @inboxPlaceholderBody.
-  ///
-  /// In en, this message translates to:
-  /// **'Android Notification Auto-Capture & Review Inbox will be enabled in Milestone 4.'**
-  String get inboxPlaceholderBody;
-
-  /// No description provided for @statsPlaceholderBody.
-  ///
-  /// In en, this message translates to:
-  /// **'Interactive spending donut chart & 6/12-month cash flow bars will be built in Milestone 2.'**
-  String get statsPlaceholderBody;
-
-  /// No description provided for @budgetsPlaceholderBody.
-  ///
-  /// In en, this message translates to:
-  /// **'Overall & category monthly budgets with subcategory rollups will be built in Milestone 2.'**
-  String get budgetsPlaceholderBody;
-
   /// No description provided for @quickAddTooltip.
   ///
   /// In en, this message translates to:
   /// **'Add transaction'**
   String get quickAddTooltip;
+
+  /// No description provided for @fastEntryShowKeypad.
+  ///
+  /// In en, this message translates to:
+  /// **'Keypad'**
+  String get fastEntryShowKeypad;
+
+  /// No description provided for @fastEntrySwapAccounts.
+  ///
+  /// In en, this message translates to:
+  /// **'Swap accounts'**
+  String get fastEntrySwapAccounts;
 
   /// No description provided for @statsPeriodCycle.
   ///

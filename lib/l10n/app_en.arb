@@ -189,10 +189,9 @@
       }
     }
   },
-  "inboxPlaceholderBody": "Android Notification Auto-Capture & Review Inbox will be enabled in Milestone 4.",
-  "statsPlaceholderBody": "Interactive spending donut chart & 6/12-month cash flow bars will be built in Milestone 2.",
-  "budgetsPlaceholderBody": "Overall & category monthly budgets with subcategory rollups will be built in Milestone 2.",
   "quickAddTooltip": "Add transaction",
+  "fastEntryShowKeypad": "Keypad",
+  "fastEntrySwapAccounts": "Swap accounts",
   "statsPeriodCycle": "Cycle",
   "statsPeriodYear": "Year",
   "statsPeriodCustom": "Custom",

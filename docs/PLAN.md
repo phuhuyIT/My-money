@@ -59,7 +59,7 @@ Check off `[x]` as each task and its verification pass.
 ---
 
 ## Milestone 6 — Localization Polish, Full Verification & Release APK
-- [ ] Audit & complete all VI / EN strings in `lib/l10n/app_en.arb` and `lib/l10n/app_vi.arb`
-- [ ] Add widget test for main navigation shell & Fast Entry calculator flow in `test/widget_test.dart`
-- [ ] Pass `flutter gen-l10n`, `flutter analyze` (0 errors), `flutter test`, `flutter build apk --debug`, and `flutter build apk --release`
-- [ ] Finalize `README.md` with exact build/install/SHA-1 instructions
+- [x] Audit & complete all VI / EN strings in `lib/l10n/app_en.arb` and `lib/l10n/app_vi.arb`
+- [x] Add widget test for main navigation shell & Fast Entry calculator flow in `test/widget_test.dart`
+- [x] Pass `flutter gen-l10n`, `flutter analyze` (0 errors), `flutter test`, `flutter build apk --debug`, and `flutter build apk --release`
+- [x] Finalize `README.md` with exact build/install/SHA-1 instructions

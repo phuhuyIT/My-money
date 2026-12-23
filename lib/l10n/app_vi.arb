@@ -189,10 +189,9 @@
       }
     }
   },
-  "inboxPlaceholderBody": "Tự động đọc thông báo Android & Hộp thư duyệt sẽ được bật ở Milestone 4.",
-  "statsPlaceholderBody": "Biểu đồ tròn theo danh mục & biểu đồ dòng tiền 6/12 tháng sẽ được xây dựng ở Milestone 2.",
-  "budgetsPlaceholderBody": "Ngân sách tổng & theo danh mục (gộp danh mục con) sẽ được xây dựng ở Milestone 2.",
   "quickAddTooltip": "Thêm giao dịch",
+  "fastEntryShowKeypad": "Bàn phím",
+  "fastEntrySwapAccounts": "Đổi tài khoản",
   "statsPeriodCycle": "Chu kỳ",
   "statsPeriodYear": "Năm",
   "statsPeriodCustom": "Tùy chọn",
